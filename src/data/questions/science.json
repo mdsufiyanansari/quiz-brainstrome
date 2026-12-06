@@ -1,0 +1,232 @@
+[
+  {
+    "id": 4,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+    "answer": "Carbon dioxide",
+    "explanation": "Plants take in carbon dioxide and water, using sunlight to produce glucose and release oxygen."
+  },
+  {
+    "id": 35,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What is the chemical symbol for water?",
+    "options": ["O2", "H2O", "CO2", "HO2"],
+    "answer": "H2O",
+    "explanation": "Each water molecule consists of two hydrogen atoms bonded to one oxygen atom."
+  },
+  {
+    "id": 36,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which planet is closest to the Sun?",
+    "options": ["Venus", "Mars", "Mercury", "Earth"],
+    "answer": "Mercury",
+    "explanation": "Mercury is the innermost planet in our solar system."
+  },
+  {
+    "id": 37,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which organ pumps blood throughout the human body?",
+    "options": ["Lungs", "Liver", "Heart", "Kidney"],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that circulates blood through the circulatory system."
+  },
+  {
+    "id": 38,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What force keeps planets orbiting around the Sun?",
+    "options": ["Magnetism", "Friction", "Gravity", "Nuclear force"],
+    "answer": "Gravity",
+    "explanation": "Gravitational attraction between the Sun and the planets keeps them in orbital motion."
+  },
+  {
+    "id": 39,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "At what temperature does pure water boil at standard sea-level pressure?",
+    "options": ["90°C", "100°C", "110°C", "120°C"],
+    "answer": "100°C",
+    "explanation": "At 1 atmosphere of pressure, pure water boils at 100°C (212°F)."
+  },
+  {
+    "id": 40,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which gas makes up approximately 78% of Earth's atmosphere?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
+    "answer": "Nitrogen",
+    "explanation": "Earth's dry atmosphere is roughly 78% nitrogen, 21% oxygen, and 1% other gases."
+  },
+  {
+    "id": 41,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What part of a plant anchors it in the soil and absorbs water?",
+    "options": ["Leaf", "Stem", "Root", "Petal"],
+    "answer": "Root",
+    "explanation": "Roots anchor the plant and absorb water and dissolved minerals from the soil."
+  },
+  {
+    "id": 42,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which vitamin is primarily produced when human skin is exposed to sunlight?",
+    "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+    "answer": "Vitamin D",
+    "explanation": "UVB rays from sunlight trigger Vitamin D synthesis in the skin."
+  },
+  {
+    "id": 5,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the SI unit of electric current?",
+    "options": ["Volt", "Ohm", "Ampere", "Watt"],
+    "answer": "Ampere",
+    "explanation": "Electric current is measured in amperes (A), equal to one coulomb of charge per second."
+  },
+  {
+    "id": 43,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the chemical symbol for gold?",
+    "options": ["Gd", "Ag", "Au", "Go"],
+    "answer": "Au",
+    "explanation": "The symbol Au comes from the Latin word for gold, 'aurum'."
+  },
+  {
+    "id": 44,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which organelle is known as the powerhouse of the cell because it generates ATP?",
+    "options": ["Golgi apparatus", "Mitochondrion", "Lysosome", "Endoplasmic reticulum"],
+    "answer": "Mitochondrion",
+    "explanation": "Mitochondria perform cellular respiration to produce most of the cell's ATP energy."
+  },
+  {
+    "id": 45,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the pH value of a neutral aqueous solution at 25°C?",
+    "options": ["0", "5", "7", "14"],
+    "answer": "7",
+    "explanation": "On the pH scale (0–14), 7 is neutral; values below 7 are acidic and above 7 are basic."
+  },
+  {
+    "id": 46,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which law states that an object remains at rest or in uniform motion unless acted upon by a net force?",
+    "options": ["Newton's First Law", "Newton's Second Law", "Newton's Third Law", "Hooke's Law"],
+    "answer": "Newton's First Law",
+    "explanation": "Newton's First Law of Motion describes inertia: velocity stays constant without a net external force."
+  },
+  {
+    "id": 47,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which blood cells are responsible for carrying oxygen from the lungs to tissues?",
+    "options": ["White blood cells", "Platelets", "Red blood cells", "Plasma cells"],
+    "answer": "Red blood cells",
+    "explanation": "Red blood cells contain hemoglobin, which binds and transports oxygen throughout the body."
+  },
+  {
+    "id": 48,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What phenomenon causes the sky to appear blue during a clear day?",
+    "options": ["Refraction", "Rayleigh scattering", "Doppler effect", "Total internal reflection"],
+    "answer": "Rayleigh scattering",
+    "explanation": "Shorter blue wavelengths of sunlight scatter more strongly off atmospheric molecules than longer red wavelengths."
+  },
+  {
+    "id": 49,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What subatomic particle determines the atomic number and identity of an element?",
+    "options": ["Neutron", "Electron", "Proton", "Positron"],
+    "answer": "Proton",
+    "explanation": "The number of protons in an atom's nucleus defines its atomic number and chemical element."
+  },
+  {
+    "id": 12,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which part of a eukaryotic cell contains most of its DNA?",
+    "options": ["Ribosome", "Nucleus", "Cell membrane", "Cytoplasm"],
+    "answer": "Nucleus",
+    "explanation": "Most genetic material (DNA) in eukaryotic cells is housed inside the membrane-bound nucleus."
+  },
+  {
+    "id": 50,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": ["3.0 × 10^6 m/s", "3.0 × 10^8 m/s", "1.5 × 10^8 m/s", "3.0 × 10^10 m/s"],
+    "answer": "3.0 × 10^8 m/s",
+    "explanation": "Light travels in a vacuum at exactly 299,792,458 meters per second, approximately 3.0 × 10^8 m/s."
+  },
+  {
+    "id": 51,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which enzyme unwinds the DNA double helix during DNA replication?",
+    "options": ["DNA polymerase", "Helicase", "Ligase", "Primase"],
+    "answer": "Helicase",
+    "explanation": "DNA helicase breaks hydrogen bonds between base pairs to separate the two strands at the replication fork."
+  },
+  {
+    "id": 52,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which thermodynamic principle states that the total entropy of an isolated system can never decrease over time?",
+    "options": ["Zeroth Law", "First Law", "Second Law", "Third Law"],
+    "answer": "Second Law",
+    "explanation": "The Second Law of Thermodynamics states that entropy in an isolated system tends to increase or remain constant."
+  },
+  {
+    "id": 53,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which noble gas has the atomic number 18?",
+    "options": ["Neon", "Argon", "Krypton", "Xenon"],
+    "answer": "Argon",
+    "explanation": "Argon (Ar) has 18 protons in its nucleus, placing it in Period 3, Group 18 of the periodic table."
+  },
+  {
+    "id": 54,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the name of the process by which a solid transitions directly into a gas without becoming liquid?",
+    "options": ["Deposition", "Condensation", "Sublimation", "Vaporization"],
+    "answer": "Sublimation",
+    "explanation": "Sublimation is the direct phase transition from solid to gas, as seen with dry ice (solid CO2)."
+  },
+  {
+    "id": 55,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "In chemistry, what does Avogadro's constant (≈ 6.022 × 10^23) represent?",
+    "options": [
+      "Mass of one proton in grams",
+      "Number of constituent particles in one mole",
+      "Energy required to ionize one hydrogen atom",
+      "Number of electrons in one coulomb"
+    ],
+    "answer": "Number of constituent particles in one mole",
+    "explanation": "One mole of any substance contains approximately 6.022 × 10^23 elementary entities."
+  },
+  {
+    "id": 56,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which particle carries the electromagnetic force in quantum electrodynamics?",
+    "options": ["Gluon", "Boson W", "Photon", "Graviton"],
+    "answer": "Photon",
+    "explanation": "The photon is the gauge boson that mediates electromagnetic interactions."
+  }
+]

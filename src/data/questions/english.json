@@ -1,0 +1,282 @@
+[
+  {
+    "id": 251,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which word is a synonym for 'happy'?",
+    "options": ["Melancholy", "Joyful", "Furious", "Anxious"],
+    "answer": "Joyful",
+    "explanation": "'Joyful' means feeling or expressing great happiness."
+  },
+  {
+    "id": 252,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which part of speech describes an action or state of being?",
+    "options": ["Noun", "Verb", "Adjective", "Preposition"],
+    "answer": "Verb",
+    "explanation": "A verb expresses an action, occurrence, or state of being."
+  },
+  {
+    "id": 253,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Choose the correctly spelled word:",
+    "options": ["Definately", "Definitely", "Definatly", "Definetely"],
+    "answer": "Definitely",
+    "explanation": "'Definitely' is spelled with an 'i' after 'n' and 'e' after 't'."
+  },
+  {
+    "id": 254,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "What is the plural form of 'child'?",
+    "options": ["Childs", "Childes", "Children", "Childrens"],
+    "answer": "Children",
+    "explanation": "'Child' has an irregular plural form: 'children'."
+  },
+  {
+    "id": 255,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which word is an antonym for 'ancient'?",
+    "options": ["Old", "Modern", "Historic", "Fossilized"],
+    "answer": "Modern",
+    "explanation": "'Modern' means relating to the present or recent times, the opposite of 'ancient'."
+  },
+  {
+    "id": 256,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Choose the correct article: 'She bought ___ umbrella before the rain started.'",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "an",
+    "explanation": "Use 'an' before words starting with a vowel sound, such as 'umbrella'."
+  },
+  {
+    "id": 257,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Identify the adjective in the sentence: 'The quick fox jumped over the fence.'",
+    "options": ["fox", "quick", "jumped", "fence"],
+    "answer": "quick",
+    "explanation": "'Quick' modifies the noun 'fox', making it an adjective."
+  },
+  {
+    "id": 258,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "What is the past tense of the irregular verb 'go'?",
+    "options": ["goed", "gone", "went", "going"],
+    "answer": "went",
+    "explanation": "The simple past tense of 'go' is 'went' ('gone' is the past participle)."
+  },
+  {
+    "id": 259,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which punctuation mark ends a direct question?",
+    "options": ["Period (.)", "Comma (,)", "Question mark (?)", "Semicolon (;)"],
+    "answer": "Question mark (?)",
+    "explanation": "A question mark (?) terminates an interrogative sentence."
+  },
+  {
+    "id": 260,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither of the answers are correct.",
+      "Neither of the answers is correct.",
+      "Neither of the answer is correct.",
+      "Neither answers is correct."
+    ],
+    "answer": "Neither of the answers is correct.",
+    "explanation": "In formal English, 'neither' as a singular subject pronoun takes the singular verb 'is'."
+  },
+  {
+    "id": 261,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the idiom 'to hit the nail on the head' mean?",
+    "options": [
+      "To make a costly mistake",
+      "To describe or identify something with complete accuracy",
+      "To postpone a difficult task",
+      "To lose one's temper"
+    ],
+    "answer": "To describe or identify something with complete accuracy",
+    "explanation": "'Hitting the nail on the head' means getting straight to the exact point or truth."
+  },
+  {
+    "id": 262,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Which sentence uses 'its' and 'it's' correctly?",
+    "options": [
+      "Its going to rain, so grab it's cover.",
+      "It's going to rain, so grab its cover.",
+      "Its' going to rain, so grab its cover.",
+      "It's going to rain, so grab it's cover."
+    ],
+    "answer": "It's going to rain, so grab its cover.",
+    "explanation": "'It's' is the contraction of 'it is', while 'its' is the possessive pronoun."
+  },
+  {
+    "id": 263,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What literary device compares two unlike things directly WITHOUT using 'like' or 'as'?",
+    "options": ["Simile", "Metaphor", "Alliteration", "Onomatopoeia"],
+    "answer": "Metaphor",
+    "explanation": "A metaphor equates two unrelated things directly (e.g., 'Time is a thief'), unlike a simile which uses 'like' or 'as'."
+  },
+  {
+    "id": 264,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the word 'ephemeral' mean?",
+    "options": [
+      "Lasting for a very short time",
+      "Impossible to forget",
+      "Deeply mysterious",
+      "Overly extravagant"
+    ],
+    "answer": "Lasting for a very short time",
+    "explanation": "'Ephemeral' describes things that are fleeting or short-lived."
+  },
+  {
+    "id": 265,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Choose the right word: 'The new policy will strongly ___ employee productivity.'",
+    "options": ["effect", "affect", "afflict", "defect"],
+    "answer": "affect",
+    "explanation": "'Affect' is primarily a verb meaning to influence; 'effect' is typically a noun meaning the result."
+  },
+  {
+    "id": 266,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Which sentence is written in the passive voice?",
+    "options": [
+      "The engineer fixed the bug.",
+      "The bug was fixed by the engineer.",
+      "The engineer is fixing the bug.",
+      "Fix the bug immediately."
+    ],
+    "answer": "The bug was fixed by the engineer.",
+    "explanation": "In passive voice, the subject ('the bug') receives the action ('was fixed')."
+  },
+  {
+    "id": 267,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the prefix 'bene-' (as in benevolent, benefit) mean?",
+    "options": ["Bad or harmful", "Good or well", "Against or opposite", "Under or below"],
+    "answer": "Good or well",
+    "explanation": "From Latin 'bene', the prefix means 'good' or 'well'."
+  },
+  {
+    "id": 268,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "In which sentence is 'whom' used grammatically correctly?",
+    "options": [
+      "Whom wrote this specification?",
+      "To whom should I address the report?",
+      "Whom is leading the meeting today?",
+      "Tell me whom called earlier."
+    ],
+    "answer": "To whom should I address the report?",
+    "explanation": "'Whom' is the objective case used as the object of a verb or preposition ('to whom')."
+  },
+  {
+    "id": 269,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence demonstrates the English subjunctive mood for a hypothetical condition?",
+    "options": [
+      "If I was the manager, I would simplify the workflow.",
+      "If I were the manager, I would simplify the workflow.",
+      "If I am the manager, I will simplify the workflow.",
+      "When I was the manager, I simplified the workflow."
+    ],
+    "answer": "If I were the manager, I would simplify the workflow.",
+    "explanation": "The counterfactual subjunctive uses 'were' rather than 'was' after 'if' for hypothetical scenarios."
+  },
+  {
+    "id": 270,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "What does the word 'ubiquitous' mean?",
+    "options": [
+      "Ambiguous and unclear",
+      "Present, appearing, or found everywhere",
+      "Extremely rare and valuable",
+      "Stubbornly resistant to change"
+    ],
+    "answer": "Present, appearing, or found everywhere",
+    "explanation": "'Ubiquitous' describes something that seems to exist everywhere at once."
+  },
+  {
+    "id": 271,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Identify the rhetorical device in: 'Ask not what your country can do for you—ask what you can do for your country.'",
+    "options": ["Oxymoron", "Chiasmus", "Hyperbole", "Euphemism"],
+    "answer": "Chiasmus",
+    "explanation": "Chiasmus reverses the grammatical or conceptual order of phrases (AB–BA structure) for rhetorical impact."
+  },
+  {
+    "id": 272,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence avoids a dangling modifier?",
+    "options": [
+      "Walking through the park, the trees looked vibrant.",
+      "Having finished the assignment, the laptop was closed.",
+      "Walking through the park, she noticed the vibrant trees.",
+      "Running late, the bus was missed."
+    ],
+    "answer": "Walking through the park, she noticed the vibrant trees.",
+    "explanation": "The subject immediately following the participial phrase ('she') must be the one performing the action ('walking')."
+  },
+  {
+    "id": 273,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "What is the distinction between 'disinterested' and 'uninterested' in precise usage?",
+    "options": [
+      "They are exact synonyms in all contexts",
+      "'Disinterested' means impartial/unbiased; 'uninterested' means bored or lacking curiosity",
+      "'Disinterested' means bored; 'uninterested' means impartial",
+      "'Uninterested' is a verb while 'disinterested' is a noun"
+    ],
+    "answer": "'Disinterested' means impartial/unbiased; 'uninterested' means bored or lacking curiosity",
+    "explanation": "A judge should be disinterested (impartial), not uninterested (indifferent)."
+  },
+  {
+    "id": 274,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which word means 'concise and exact use of words in writing or speech'?",
+    "options": ["Prolixity", "Brevity", "Verbosity", "Circumlocution"],
+    "answer": "Brevity",
+    "explanation": "'Brevity' refers to concise, exact expression; prolixity, verbosity, and circumlocution mean using too many words."
+  },
+  {
+    "id": 275,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence uses a semicolon correctly?",
+    "options": [
+      "Although it rained; we walked to the library.",
+      "She packed three essentials; a notebook, a pen, and water.",
+      "The build succeeded; however, two edge-case tests still need review.",
+      "He wanted to stay; and finish reading."
+    ],
+    "answer": "The build succeeded; however, two edge-case tests still need review.",
+    "explanation": "A semicolon joins two closely related independent clauses, optionally linked by a conjunctive adverb like 'however'."
+  }
+]

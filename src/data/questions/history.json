@@ -1,0 +1,227 @@
+[
+  {
+    "id": 201,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who was the first President of the United States?",
+    "options": ["Thomas Jefferson", "John Adams", "George Washington", "Abraham Lincoln"],
+    "answer": "George Washington",
+    "explanation": "George Washington took office as the first U.S. President in 1789."
+  },
+  {
+    "id": 202,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "In which year did humans first land on the Moon during the Apollo 11 mission?",
+    "options": ["1965", "1969", "1972", "1975"],
+    "answer": "1969",
+    "explanation": "Neil Armstrong and Buzz Aldrin landed on the Moon on July 20, 1969."
+  },
+  {
+    "id": 203,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ancient civilization built the pyramids of Giza?",
+    "options": ["Mesopotamian", "Egyptian", "Greek", "Roman"],
+    "answer": "Egyptian",
+    "explanation": "The Great Pyramids of Giza were constructed during Egypt's Old Kingdom around 2560 BCE."
+  },
+  {
+    "id": 204,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "In which year did World War II end?",
+    "options": ["1942", "1944", "1945", "1948"],
+    "answer": "1945",
+    "explanation": "World War II ended in 1945 following the surrenders of Germany in May and Japan in September."
+  },
+  {
+    "id": 205,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who invented the movable-type printing press in Europe around 1440?",
+    "options": ["Johannes Gutenberg", "Galileo Galilei", "Martin Luther", "Isaac Newton"],
+    "answer": "Johannes Gutenberg",
+    "explanation": "Johannes Gutenberg's movable-type printing press revolutionized the spread of knowledge across Europe."
+  },
+  {
+    "id": 206,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which famous wall in Berlin fell in November 1989?",
+    "options": ["Hadrian's Wall", "Berlin Wall", "Western Wall", "Great Wall"],
+    "answer": "Berlin Wall",
+    "explanation": "The fall of the Berlin Wall on November 9, 1989 symbolized the end of the Cold War division of Germany."
+  },
+  {
+    "id": 207,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who was the first Prime Minister of independent India?",
+    "options": ["Mahatma Gandhi", "Sardar Vallabhbhai Patel", "Jawaharlal Nehru", "B. R. Ambedkar"],
+    "answer": "Jawaharlal Nehru",
+    "explanation": "Jawaharlal Nehru served as India's first Prime Minister from 1947 until 1964."
+  },
+  {
+    "id": 208,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ship sank on its maiden voyage in April 1912 after hitting an iceberg?",
+    "options": ["RMS Lusitania", "RMS Titanic", "HMHS Britannic", "SS Andrea Doria"],
+    "answer": "RMS Titanic",
+    "explanation": "RMS Titanic struck an iceberg in the North Atlantic and sank on April 15, 1912."
+  },
+  {
+    "id": 209,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ancient empire was centered in Rome and expanded across the Mediterranean?",
+    "options": ["Persian Empire", "Roman Empire", "Byzantine Empire", "Maurya Empire"],
+    "answer": "Roman Empire",
+    "explanation": "The Roman Empire dominated the Mediterranean basin, Western Europe, and parts of the Near East."
+  },
+  {
+    "id": 210,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "In what year was the Magna Carta sealed by King John of England?",
+    "options": ["1066", "1215", "1348", "1492"],
+    "answer": "1215",
+    "explanation": "King John sealed the Magna Carta at Runnymede in June 1215, limiting royal authority under law."
+  },
+  {
+    "id": 211,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which 14th–17th century European cultural movement marked a rebirth of classical art, science, and humanism?",
+    "options": ["The Enlightenment", "The Renaissance", "The Industrial Revolution", "The Reformation"],
+    "answer": "The Renaissance",
+    "explanation": "The Renaissance began in Italy in the 14th century and transformed European art, science, and philosophy."
+  },
+  {
+    "id": 212,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which South American civilization built Machu Picchu in the Andes Mountains?",
+    "options": ["Maya", "Aztec", "Inca", "Olmec"],
+    "answer": "Inca",
+    "explanation": "Machu Picchu was built by the Inca Empire in the 15th century in modern-day Peru."
+  },
+  {
+    "id": 213,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "In which year did the French Revolution begin with the storming of the Bastille?",
+    "options": ["1776", "1789", "1799", "1815"],
+    "answer": "1789",
+    "explanation": "Parisians stormed the Bastille fortress on July 14, 1789, sparking the French Revolution."
+  },
+  {
+    "id": 214,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which ancient trade network connected East Asia and the Mediterranean for centuries?",
+    "options": ["Amber Road", "Silk Road", "Spice Strait", "Trans-Saharan Trail"],
+    "answer": "Silk Road",
+    "explanation": "The Silk Road linked China, Central Asia, India, Persia, and the Mediterranean through overland and maritime routes."
+  },
+  {
+    "id": 215,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Who became the first democratically elected President of South Africa in 1994?",
+    "options": ["Desmond Tutu", "Nelson Mandela", "Thabo Mbeki", "Steve Biko"],
+    "answer": "Nelson Mandela",
+    "explanation": "After 27 years of imprisonment, Nelson Mandela won South Africa's first multiracial democratic election in 1994."
+  },
+  {
+    "id": 216,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which U.S. President issued the Emancipation Proclamation in 1863?",
+    "options": ["Ulysses S. Grant", "Andrew Jackson", "Abraham Lincoln", "James Buchanan"],
+    "answer": "Abraham Lincoln",
+    "explanation": "Abraham Lincoln issued the Emancipation Proclamation on January 1, 1863 during the American Civil War."
+  },
+  {
+    "id": 217,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which empire was ruled by Mansa Musa, famed for his 14th-century wealth and patronage of Timbuktu?",
+    "options": ["Songhai Empire", "Mali Empire", "Ghana Empire", "Ethiopian Empire"],
+    "answer": "Mali Empire",
+    "explanation": "Mansa Musa ruled the West African Mali Empire from roughly 1312 to 1337."
+  },
+  {
+    "id": 218,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1648 series of treaties ended the Thirty Years' War and helped establish Westphalian state sovereignty?",
+    "options": ["Treaty of Utrecht", "Peace of Westphalia", "Congress of Vienna", "Treaty of Tordesillas"],
+    "answer": "Peace of Westphalia",
+    "explanation": "Signed in Münster and Osnabrück in 1648, the Peace of Westphalia ended the Thirty Years' War."
+  },
+  {
+    "id": 219,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Who was the first Emperor of a unified China in 221 BCE?",
+    "options": ["Emperor Wu of Han", "Qin Shi Huang", "Kublai Khan", "Sun Yat-sen"],
+    "answer": "Qin Shi Huang",
+    "explanation": "Qin Shi Huang unified the Warring States in 221 BCE, standardized weights and script, and commissioned the Terracotta Army."
+  },
+  {
+    "id": 220,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1868 political transformation ended feudal shogunate rule and rapidly modernized Japan?",
+    "options": ["Tokugawa Restoration", "Meiji Restoration", "Taisho Reform", "Heian Revival"],
+    "answer": "Meiji Restoration",
+    "explanation": "The Meiji Restoration restored imperial rule in 1868 and launched Japan's rapid industrialization."
+  },
+  {
+    "id": 221,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which ancient Babylonian ruler promulgated one of the earliest surviving written legal codes?",
+    "options": ["Nebuchadnezzar II", "Hammurabi", "Cyrus the Great", "Ashurbanipal"],
+    "answer": "Hammurabi",
+    "explanation": "The Code of Hammurabi (c. 1750 BCE) inscribed 282 laws onto a basalt stele."
+  },
+  {
+    "id": 222,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "In 1494, which treaty divided newly encountered non-European lands between Spain and Portugal?",
+    "options": ["Treaty of Tordesillas", "Treaty of Zaragoza", "Treaty of Paris", "Treaty of Verdun"],
+    "answer": "Treaty of Tordesillas",
+    "explanation": "The 1494 Treaty of Tordesillas drew a meridian line splitting new territories between Castile and Portugal."
+  },
+  {
+    "id": 223,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which Indian emperor of the Maurya Dynasty embraced Buddhism after the Kalinga War and erected rock edicts?",
+    "options": ["Chandragupta Maurya", "Ashoka", "Samudragupta", "Harsha"],
+    "answer": "Ashoka",
+    "explanation": "Ashoka the Great renounced conquest after Kalinga (c. 261 BCE) and promoted dharma across South Asia."
+  },
+  {
+    "id": 224,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1919 treaty officially ended the state of war between Germany and the Allied Powers after WWI?",
+    "options": ["Treaty of Brest-Litovsk", "Treaty of Versailles", "Treaty of Saint-Germain", "Treaty of Sevres"],
+    "answer": "Treaty of Versailles",
+    "explanation": "Signed on June 28, 1919, the Treaty of Versailles imposed territorial and reparation terms on Germany."
+  },
+  {
+    "id": 225,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which Byzantine emperor commissioned the compilation of Roman law known as the Corpus Juris Civilis?",
+    "options": ["Constantine I", "Justinian I", "Basil II", "Heraclius"],
+    "answer": "Justinian I",
+    "explanation": "Emperor Justinian I ordered the codification of Roman law in the 530s CE, shaping European legal traditions."
+  }
+]

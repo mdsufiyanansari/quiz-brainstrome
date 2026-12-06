@@ -1,0 +1,287 @@
+[
+  {
+    "id": 126,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which keyword declares a block-scoped variable whose value cannot be reassigned?",
+    "options": ["var", "let", "const", "static"],
+    "answer": "const",
+    "explanation": "'const' creates a block-scoped binding that cannot be reassigned after initialization."
+  },
+  {
+    "id": 127,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which operator checks both value and data type equality without type coercion?",
+    "options": ["==", "===", "=", "!="],
+    "answer": "===",
+    "explanation": "The strict equality operator (===) compares both value and type without implicit coercion."
+  },
+  {
+    "id": 128,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which array method adds one or more elements to the end of an array and returns the new length?",
+    "options": ["pop()", "shift()", "push()", "unshift()"],
+    "answer": "push()",
+    "explanation": "Array.prototype.push() appends elements to the end of an array."
+  },
+  {
+    "id": 129,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "What is the result of typeof [] in JavaScript?",
+    "options": ["\"array\"", "\"object\"", "\"list\"", "\"undefined\""],
+    "answer": "\"object\"",
+    "explanation": "Arrays are specialized objects in JavaScript, so typeof [] returns 'object'; use Array.isArray() to test for arrays."
+  },
+  {
+    "id": 130,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which syntax creates a template literal allowing embedded expressions?",
+    "options": ["Single quotes ' '", "Double quotes \" \"", "Backticks ` `", "Angle brackets < >"],
+    "answer": "Backticks ` `",
+    "explanation": "Backticks (`...`) support multi-line strings and `${expression}` interpolation."
+  },
+  {
+    "id": 131,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which DOM method selects the first element matching a CSS selector?",
+    "options": ["document.getElement()", "document.querySelector()", "document.select()", "document.findAll()"],
+    "answer": "document.querySelector()",
+    "explanation": "document.querySelector() returns the first Element within the document matching the specified CSS selector."
+  },
+  {
+    "id": 132,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "What does NaN stand for in JavaScript?",
+    "options": ["Null and None", "Not a Number", "New Array Node", "No Assigned Name"],
+    "answer": "Not a Number",
+    "explanation": "NaN represents an invalid or unrepresentable numeric result."
+  },
+  {
+    "id": 133,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which method converts a JavaScript object into a JSON string?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.encode()", "Object.toJSON()"],
+    "answer": "JSON.stringify()",
+    "explanation": "JSON.stringify() serializes a JavaScript value into a JSON-formatted string."
+  },
+  {
+    "id": 134,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which array method returns a new array containing only elements that pass a test function?",
+    "options": ["map()", "forEach()", "filter()", "reduce()"],
+    "answer": "filter()",
+    "explanation": "filter() creates a shallow-copied array containing elements for which the predicate returns truthy."
+  },
+  {
+    "id": 135,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What is a closure in JavaScript?",
+    "options": [
+      "A syntax error when braces are unclosed",
+      "A function bundled together with references to its lexical outer scope",
+      "A method that immediately terminates a loop",
+      "A private class constructor"
+    ],
+    "answer": "A function bundled together with references to its lexical outer scope",
+    "explanation": "A closure gives an inner function continued access to variables from its enclosing lexical scope even after the outer function returns."
+  },
+  {
+    "id": 136,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "Which operator returns its right-hand operand only when the left-hand operand is null or undefined?",
+    "options": ["||", "&&", "??", "?:"],
+    "answer": "??",
+    "explanation": "The nullish coalescing operator (??) falls back only for null or undefined, preserving 0, false, and ''."
+  },
+  {
+    "id": 137,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What are the three possible states of a JavaScript Promise?",
+    "options": [
+      "start, running, finished",
+      "pending, fulfilled, rejected",
+      "waiting, resolved, failed",
+      "open, closed, errored"
+    ],
+    "answer": "pending, fulfilled, rejected",
+    "explanation": "A Promise starts as pending and settles into either fulfilled or rejected."
+  },
+  {
+    "id": 138,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What does event.stopPropagation() do in the DOM?",
+    "options": [
+      "Prevents the browser's default action such as form submission",
+      "Stops the event from bubbling or capturing further up/down the DOM tree",
+      "Removes all event listeners on the document",
+      "Cancels pending fetch requests"
+    ],
+    "answer": "Stops the event from bubbling or capturing further up/down the DOM tree",
+    "explanation": "stopPropagation() halts further propagation in the capturing and bubbling phases; preventDefault() cancels default browser behavior."
+  },
+  {
+    "id": 139,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What does Promise.allSettled(promises) resolve with?",
+    "options": [
+      "Only the first fulfilled promise value",
+      "Rejects immediately if any single promise rejects",
+      "An array of outcome objects describing whether each promise fulfilled or rejected",
+      "A boolean indicating all promises succeeded"
+    ],
+    "answer": "An array of outcome objects describing whether each promise fulfilled or rejected",
+    "explanation": "Promise.allSettled waits for every promise to settle and returns { status, value | reason } for each."
+  },
+  {
+    "id": 140,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "How does an arrow function handle the 'this' binding?",
+    "options": [
+      "It binds 'this' to the global window always",
+      "It inherits 'this' lexically from its enclosing scope",
+      "It binds 'this' dynamically at call time",
+      "It cannot access 'this' at all"
+    ],
+    "answer": "It inherits 'this' lexically from its enclosing scope",
+    "explanation": "Arrow functions do not create their own 'this'; they capture the 'this' value of the surrounding lexical context."
+  },
+  {
+    "id": 141,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "Which data structure guarantees unique values and preserves insertion order?",
+    "options": ["Array", "Set", "WeakMap", "Object"],
+    "answer": "Set",
+    "explanation": "A Set stores unique values (by SameValueZero equality) in insertion order."
+  },
+  {
+    "id": 142,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What is the Temporal Dead Zone (TDZ) in JavaScript?",
+    "options": [
+      "Memory leaked by detached DOM nodes",
+      "The period between entering a block scope and a let/const variable's declaration being initialized",
+      "The delay before setTimeout executes",
+      "Time spent waiting for garbage collection"
+    ],
+    "answer": "The period between entering a block scope and a let/const variable's declaration being initialized",
+    "explanation": "Accessing a let or const binding in its TDZ throws a ReferenceError."
+  },
+  {
+    "id": 143,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "In the browser event loop, which queue has higher priority after the current call stack clears?",
+    "options": [
+      "setTimeout macrotask queue",
+      "Microtask queue (Promise callbacks, queueMicrotask)",
+      "requestAnimationFrame callback queue",
+      "Network I/O callback queue"
+    ],
+    "answer": "Microtask queue (Promise callbacks, queueMicrotask)",
+    "explanation": "The event loop drains the entire microtask queue after each task before picking the next macrotask or painting."
+  },
+  {
+    "id": 144,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does structuredClone(value) do that JSON.parse(JSON.stringify(value)) cannot?",
+    "options": [
+      "Clones functions and DOM nodes",
+      "Handles circular references, Date, Map, Set, and RegExp natively",
+      "Serializes prototype methods automatically",
+      "Mutates the original object in place"
+    ],
+    "answer": "Handles circular references, Date, Map, Set, and RegExp natively",
+    "explanation": "structuredClone performs a deep clone preserving circular references and built-in types like Date, Map, Set, and ArrayBuffer."
+  },
+  {
+    "id": 145,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What is the key difference between WeakMap and Map?",
+    "options": [
+      "WeakMap allows primitive keys while Map only allows objects",
+      "WeakMap holds weak references to object keys so unused keys can be garbage-collected",
+      "WeakMap preserves insertion order for iteration with .keys()",
+      "WeakMap is synchronized across Web Workers"
+    ],
+    "answer": "WeakMap holds weak references to object keys so unused keys can be garbage-collected",
+    "explanation": "WeakMap keys must be objects (or non-registered symbols) and do not prevent garbage collection; WeakMap is not enumerable."
+  },
+  {
+    "id": 146,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What will Object.is(NaN, NaN) and Object.is(+0, -0) return respectively?",
+    "options": ["false, true", "true, false", "true, true", "false, false"],
+    "answer": "true, false",
+    "explanation": "Unlike ===, Object.is treats NaN as equal to NaN (true) and distinguishes +0 from -0 (false)."
+  },
+  {
+    "id": 147,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does the AbortController API enable with fetch()?",
+    "options": [
+      "Automatic retry with exponential backoff",
+      "Canceling an in-flight fetch request via its AbortSignal",
+      "Streaming JSON chunks in reverse",
+      "Bypassing browser CORS preflight checks"
+    ],
+    "answer": "Canceling an in-flight fetch request via its AbortSignal",
+    "explanation": "Passing controller.signal to fetch lets controller.abort() cancel the pending request and reject with an AbortError."
+  },
+  {
+    "id": 148,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "Why are ES Modules (ESM) statically analyzable compared to CommonJS require()?",
+    "options": [
+      "ESM imports/exports must appear at the top level with static string specifiers",
+      "ESM runs exclusively on the server",
+      "ESM disables strict mode by default",
+      "ESM executes synchronously without parsing"
+    ],
+    "answer": "ESM imports/exports must appear at the top level with static string specifiers",
+    "explanation": "Static import/export syntax allows bundlers like Vite/Rollup to construct the module graph and perform tree-shaking at build time."
+  },
+  {
+    "id": 149,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does a JavaScript Proxy object allow you to do?",
+    "options": [
+      "Run scripts on a separate origin domain",
+      "Intercept and customize fundamental operations like property lookup, assignment, and function invocation",
+      "Compile JavaScript directly to WebAssembly",
+      "Encrypt object properties in memory"
+    ],
+    "answer": "Intercept and customize fundamental operations like property lookup, assignment, and function invocation",
+    "explanation": "Proxy wraps a target object with handler traps (get, set, has, apply, etc.) to customize behavior."
+  },
+  {
+    "id": 150,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "In JavaScript, what is the output of console.log(0.1 + 0.2 === 0.3)?",
+    "options": ["true", "false", "undefined", "TypeError"],
+    "answer": "false",
+    "explanation": "IEEE 754 binary floating-point representation makes 0.1 + 0.2 equal 0.30000000000000004, which is not strictly equal to 0.3."
+  }
+]

@@ -1,0 +1,267 @@
+[
+  {
+    "id": 101,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Core Program Utility",
+      "Central Power Unit"
+    ],
+    "answer": "Central Processing Unit",
+    "explanation": "The CPU executes instructions that make up a computer program."
+  },
+  {
+    "id": 102,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "How many bits are in one byte?",
+    "options": ["4", "8", "16", "32"],
+    "answer": "8",
+    "explanation": "A standard byte consists of 8 bits, capable of representing 256 distinct values."
+  },
+  {
+    "id": 103,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+    "options": ["Queue", "Stack", "Linked List", "Hash Table"],
+    "answer": "Stack",
+    "explanation": "In a stack, the most recently pushed element is the first one popped."
+  },
+  {
+    "id": 104,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which number system uses only the digits 0 and 1?",
+    "options": ["Decimal", "Octal", "Binary", "Hexadecimal"],
+    "answer": "Binary",
+    "explanation": "Binary is a base-2 numeral system consisting solely of bits 0 and 1."
+  },
+  {
+    "id": 105,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which data structure follows the First-In, First-Out (FIFO) principle?",
+    "options": ["Stack", "Tree", "Queue", "Graph"],
+    "answer": "Queue",
+    "explanation": "In a queue, elements are removed in the exact order they were inserted."
+  },
+  {
+    "id": 106,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does RAM stand for?",
+    "options": [
+      "Readily Available Memory",
+      "Random Access Memory",
+      "Rapid Allocation Module",
+      "Read Access Memory"
+    ],
+    "answer": "Random Access Memory",
+    "explanation": "RAM is volatile main memory allowing fast read and write access in any order."
+  },
+  {
+    "id": 107,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What is the decimal value of the binary number 1010?",
+    "options": ["8", "10", "12", "14"],
+    "answer": "10",
+    "explanation": "1010 in binary equals (1×8) + (0×4) + (1×2) + (0×1) = 10."
+  },
+  {
+    "id": 108,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which logic gate outputs true only when both inputs are true?",
+    "options": ["OR", "XOR", "AND", "NAND"],
+    "answer": "AND",
+    "explanation": "An AND gate produces 1 if and only if all of its inputs are 1."
+  },
+  {
+    "id": 109,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What is a primary key in a relational database table?",
+    "options": [
+      "A password used to encrypt the table",
+      "A column or set of columns that uniquely identifies each row",
+      "A backup copy of the database",
+      "An index on text fields only"
+    ],
+    "answer": "A column or set of columns that uniquely identifies each row",
+    "explanation": "A primary key uniquely identifies every record in a relational table and cannot contain NULL."
+  },
+  {
+    "id": 110,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "answer": "O(log n)",
+    "explanation": "Binary search halves the remaining search space on each comparison, yielding O(log n) worst-case time."
+  },
+  {
+    "id": 111,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which tree traversal visits the left subtree, then the root, then the right subtree?",
+    "options": ["Preorder", "Inorder", "Postorder", "Level-order"],
+    "answer": "Inorder",
+    "explanation": "Inorder traversal (Left → Root → Right) yields sorted values on a Binary Search Tree."
+  },
+  {
+    "id": 112,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which graph traversal algorithm uses a queue and explores nodes level by level?",
+    "options": [
+      "Depth-First Search (DFS)",
+      "Breadth-First Search (BFS)",
+      "Topological Sort",
+      "Kruskal's Algorithm"
+    ],
+    "answer": "Breadth-First Search (BFS)",
+    "explanation": "BFS uses a FIFO queue to visit all neighbors at depth d before moving to depth d + 1."
+  },
+  {
+    "id": 113,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What is the average-case time complexity of hash table lookup with a good hash function?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"],
+    "answer": "O(1)",
+    "explanation": "Hash tables compute a bucket index in constant time, giving O(1) expected lookup."
+  },
+  {
+    "id": 114,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "In operating systems, what is a deadlock?",
+    "options": [
+      "A process waiting indefinitely because resources are held in a circular wait",
+      "A CPU cache miss during context switching",
+      "An infinite loop inside a single thread",
+      "Memory fragmentation on disk"
+    ],
+    "answer": "A process waiting indefinitely because resources are held in a circular wait",
+    "explanation": "Deadlock occurs when two or more processes block forever waiting for resources held by each other."
+  },
+  {
+    "id": 115,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which sorting algorithm guarantees O(n log n) worst-case time complexity and is stable?",
+    "options": ["Quick Sort", "Merge Sort", "Selection Sort", "Bubble Sort"],
+    "answer": "Merge Sort",
+    "explanation": "Merge Sort always divides and merges in O(n log n) time while preserving relative order of equal elements."
+  },
+  {
+    "id": 116,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What does ACID stand for in database transactions?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Integrity, Distribution",
+      "Async, Concurrent, Indexed, Distributed",
+      "Atomic, Cached, Isolated, Durable"
+    ],
+    "answer": "Atomicity, Consistency, Isolation, Durability",
+    "explanation": "ACID properties guarantee reliable execution of database transactions even during failures or concurrency."
+  },
+  {
+    "id": 117,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which CPU scheduling algorithm can cause starvation for long processes if short jobs keep arriving?",
+    "options": ["Round Robin", "First-Come, First-Served", "Shortest Job First", "Priority-free FIFO"],
+    "answer": "Shortest Job First",
+    "explanation": "Shortest Job First (SJF) continually prioritizes shorter jobs, potentially starving long-running processes."
+  },
+  {
+    "id": 118,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which theorem states that a distributed data store can simultaneously provide at most two of Consistency, Availability, and Partition Tolerance?",
+    "options": ["Amdahl's Law", "CAP Theorem", "Little's Law", "Rice's Theorem"],
+    "answer": "CAP Theorem",
+    "explanation": "Brewer's CAP Theorem proves that during a network partition, a distributed system must trade off consistency or availability."
+  },
+  {
+    "id": 119,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Why does Dijkstra's algorithm fail to guarantee shortest paths when negative edge weights exist?",
+    "options": [
+      "It requires the graph to be a tree",
+      "Once a vertex is finalized as visited, a negative edge later cannot shorten it",
+      "Priority queues cannot store negative integers",
+      "It only works on undirected graphs"
+    ],
+    "answer": "Once a vertex is finalized as visited, a negative edge later cannot shorten it",
+    "explanation": "Dijkstra greedily assumes path distances only grow; negative edges violate this monotonicity."
+  },
+  {
+    "id": 120,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "What is the tight amortized time complexity of a sequence of m Union-Find operations using path compression and union by rank?",
+    "options": ["O(m log n)", "O(m α(n))", "O(m √n)", "O(m n)"],
+    "answer": "O(m α(n))",
+    "explanation": "With both optimizations, Disjoint Set Union runs in O(m α(n)), where α is the inverse Ackermann function."
+  },
+  {
+    "id": 121,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which problem was proven undecidable by Alan Turing in 1936?",
+    "options": ["Traveling Salesman Problem", "Halting Problem", "Boolean Satisfiability (SAT)", "Graph Coloring"],
+    "answer": "Halting Problem",
+    "explanation": "Turing proved no general algorithm can decide for all program-input pairs whether the program eventually halts."
+  },
+  {
+    "id": 122,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "In virtual memory systems, what does a Translation Lookaside Buffer (TLB) cache?",
+    "options": [
+      "Recently fetched disk sectors",
+      "Recent virtual-to-physical page number translations",
+      "CPU branch prediction targets",
+      "Open file descriptors per process"
+    ],
+    "answer": "Recent virtual-to-physical page number translations",
+    "explanation": "The TLB is a fast hardware cache inside the MMU that speeds up virtual memory address translation."
+  },
+  {
+    "id": 123,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which concurrency anomaly happens when two transactions read the same value, compute updates, and one overwrites the other's commit?",
+    "options": ["Phantom read", "Lost update", "Deadlock", "Thrashing"],
+    "answer": "Lost update",
+    "explanation": "A lost update occurs when concurrent read-modify-write cycles overwrite each other without proper locking or optimistic concurrency control."
+  },
+  {
+    "id": 124,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "What is the minimum number of comparisons needed to sort 5 arbitrary elements in the worst case?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "explanation": "Since log2(5!) = log2(120) ≈ 6.91, at least 7 comparisons are required (and achievable via Ford-Johnson merge-insertion)."
+  },
+  {
+    "id": 125,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which type of B-Tree variant stores all row pointers/values only in leaf nodes linked sequentially for fast range scans?",
+    "options": ["Red-Black Tree", "B+ Tree", "AVL Tree", "Trie"],
+    "answer": "B+ Tree",
+    "explanation": "Databases commonly use B+ Trees because internal nodes only store keys while linked leaf nodes hold values for efficient range queries."
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": 9,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "What number comes next in the sequence: 2, 4, 6, 8, ...?",
+    "options": ["9", "10", "11", "12"],
+    "answer": "10",
+    "explanation": "Each term increases by 2, so 8 + 2 = 10."
+  },
+  {
+    "id": 78,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "If all roses are flowers and some flowers fade quickly, which statement must be true?",
+    "options": [
+      "All roses fade quickly",
+      "All flowers are roses",
+      "Every rose is a flower",
+      "No flowers fade quickly"
+    ],
+    "answer": "Every rose is a flower",
+    "explanation": "From 'all roses are flowers', it logically follows that every rose is a flower."
+  },
+  {
+    "id": 79,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Find the odd one out: Apple, Banana, Carrot, Mango.",
+    "options": ["Apple", "Banana", "Carrot", "Mango"],
+    "answer": "Carrot",
+    "explanation": "Apple, Banana, and Mango are fruits, whereas Carrot is a root vegetable."
+  },
+  {
+    "id": 80,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "What letter comes next: A, C, E, G, ...?",
+    "options": ["H", "I", "J", "K"],
+    "answer": "I",
+    "explanation": "The pattern skips one letter each time (A, C, E, G, I)."
+  },
+  {
+    "id": 81,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "A clock shows 3:00. What is the smaller angle between the hour and minute hands?",
+    "options": ["45°", "60°", "90°", "120°"],
+    "answer": "90°",
+    "explanation": "At 3:00, the minute hand points to 12 and the hour hand points to 3, forming a 90° right angle."
+  },
+  {
+    "id": 82,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "If 'CAT' is coded as 3-1-20, how is 'DOG' coded using alphabet positions?",
+    "options": ["4-15-7", "4-14-7", "3-15-7", "4-15-8"],
+    "answer": "4-15-7",
+    "explanation": "D is the 4th letter, O is the 15th, and G is the 7th."
+  },
+  {
+    "id": 83,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Which number completes the series: 5, 10, 20, 40, ...?",
+    "options": ["60", "70", "80", "100"],
+    "answer": "80",
+    "explanation": "Each term is multiplied by 2: 40 × 2 = 80."
+  },
+  {
+    "id": 84,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Maya is taller than Liam, and Liam is taller than Noah. Who is the shortest?",
+    "options": ["Maya", "Liam", "Noah", "Cannot be determined"],
+    "answer": "Noah",
+    "explanation": "Since Maya > Liam > Noah in height, Noah is the shortest."
+  },
+  {
+    "id": 85,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Book is to Reading as Fork is to:",
+    "options": ["Writing", "Eating", "Cooking", "Drawing"],
+    "answer": "Eating",
+    "explanation": "A book is a tool used for reading, just as a fork is a utensil used for eating."
+  },
+  {
+    "id": 10,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "A book costs ₹120 after a 20% discount. What was its original price?",
+    "options": ["₹140", "₹144", "₹150", "₹160"],
+    "answer": "₹150",
+    "explanation": "₹120 is 80% of the original price, so 120 ÷ 0.8 = ₹150."
+  },
+  {
+    "id": 86,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "What number comes next in the sequence: 1, 1, 2, 3, 5, 8, 13, ...?",
+    "options": ["18", "20", "21", "24"],
+    "answer": "21",
+    "explanation": "In the Fibonacci sequence, each number is the sum of the two preceding ones: 8 + 13 = 21."
+  },
+  {
+    "id": 87,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "A person walks 4 km North, then turns right and walks 3 km East. How far are they from the starting point?",
+    "options": ["5 km", "6 km", "7 km", "1 km"],
+    "answer": "5 km",
+    "explanation": "By the Pythagorean theorem, √(4² + 3²) = √(16 + 9) = 5 km."
+  },
+  {
+    "id": 88,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?",
+    "options": ["1 minute", "5 minutes", "20 minutes", "100 minutes"],
+    "answer": "5 minutes",
+    "explanation": "Each machine makes 1 widget in 5 minutes, so 100 machines working simultaneously take 5 minutes for 100 widgets."
+  },
+  {
+    "id": 89,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "Pointing to a photograph, Alex says, 'He is the only son of my father's father.' Who is in the photograph?",
+    "options": ["Alex's brother", "Alex's uncle", "Alex's father", "Alex's grandfather"],
+    "answer": "Alex's father",
+    "explanation": "Alex's father's father is Alex's paternal grandfather; his only son is Alex's father."
+  },
+  {
+    "id": 90,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "Find the missing number: 3, 9, 27, 81, ...?",
+    "options": ["162", "216", "243", "324"],
+    "answer": "243",
+    "explanation": "Each number is multiplied by 3: 81 × 3 = 243."
+  },
+  {
+    "id": 91,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "In a row of 25 students, Priya is 9th from the left. What is her position from the right?",
+    "options": ["15th", "16th", "17th", "18th"],
+    "answer": "17th",
+    "explanation": "Position from right = 25 - 9 + 1 = 17th."
+  },
+  {
+    "id": 92,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "If today is Wednesday, what day of the week will it be 45 days from today?",
+    "options": ["Friday", "Saturday", "Sunday", "Monday"],
+    "answer": "Saturday",
+    "explanation": "45 mod 7 = 3 days. Three days after Wednesday is Saturday."
+  },
+  {
+    "id": 93,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "What number comes next: 2, 6, 12, 20, 30, 42, ...?",
+    "options": ["52", "54", "56", "60"],
+    "answer": "56",
+    "explanation": "The pattern is n(n + 1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7, so next is 7×8 = 56."
+  },
+  {
+    "id": 94,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Which statement is logically equivalent to: 'If it rains, the match is canceled'?",
+    "options": [
+      "If it does not rain, the match is not canceled",
+      "If the match is canceled, it rained",
+      "If the match is not canceled, it did not rain",
+      "It rains if and only if the match is canceled"
+    ],
+    "answer": "If the match is not canceled, it did not rain",
+    "explanation": "An implication (P → Q) is logically equivalent to its contrapositive (¬Q → ¬P)."
+  },
+  {
+    "id": 95,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "A snail climbs 3 m up a 10 m wall during the day and slips 2 m down at night. On which day does it reach the top?",
+    "options": ["7th day", "8th day", "9th day", "10th day"],
+    "answer": "8th day",
+    "explanation": "After 7 full days and nights it is at 7 m. On the 8th day it climbs 3 m to reach 10 m before slipping."
+  },
+  {
+    "id": 96,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "In a group of 40 people, 24 like coffee, 18 like tea, and 6 like neither. How many like both?",
+    "options": ["6", "8", "10", "12"],
+    "answer": "8",
+    "explanation": "People liking at least one = 40 - 6 = 34. Both = 24 + 18 - 34 = 8."
+  },
+  {
+    "id": 97,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "You have 8 identical-looking coins, one of which is slightly heavier. Using a balance scale, what is the minimum number of weighings guaranteed to find it?",
+    "options": ["1", "2", "3", "4"],
+    "answer": "2",
+    "explanation": "Weigh 3 vs 3. If unequal, weigh 1 vs 1 from the heavier 3; if equal, weigh the remaining 2 coins (1 vs 1)."
+  },
+  {
+    "id": 98,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Find the next term: 4, 9, 25, 49, 121, ...?",
+    "options": ["144", "169", "196", "225"],
+    "answer": "169",
+    "explanation": "These are squares of consecutive prime numbers: 2², 3², 5², 7², 11², so next is 13² = 169."
+  },
+  {
+    "id": 99,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Two trains 120 m and 180 m long run in opposite directions at 54 km/h and 36 km/h. How long do they take to cross each other completely?",
+    "options": ["10 seconds", "12 seconds", "15 seconds", "18 seconds"],
+    "answer": "12 seconds",
+    "explanation": "Relative speed = 54 + 36 = 90 km/h = 25 m/s. Total distance = 120 + 180 = 300 m. Time = 300 / 25 = 12 s."
+  },
+  {
+    "id": 100,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Three switches outside a closed room control three bulbs inside. You may enter the room only once. How can you identify all three switches?",
+    "options": [
+      "Flip all three switches at once",
+      "Leave one on, turn one on for 5 minutes then off, and leave one off",
+      "Toggle each switch rapidly three times",
+      "It is impossible in a single visit"
+    ],
+    "answer": "Leave one on, turn one on for 5 minutes then off, and leave one off",
+    "explanation": "Inside the room: the lit bulb matches the ON switch, the warm unlit bulb matches the recently turned-off switch, and the cool unlit bulb matches the untouched switch."
+  }
+]

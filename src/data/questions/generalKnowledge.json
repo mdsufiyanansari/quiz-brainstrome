@@ -1,0 +1,237 @@
+[
+  {
+    "id": 1,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which is the largest planet in our solar system?",
+    "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in our solar system, with a diameter more than 11 times that of Earth."
+  },
+  {
+    "id": 2,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "What is the capital of Japan?",
+    "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+    "answer": "Tokyo",
+    "explanation": "Tokyo has served as the capital city of Japan since 1868."
+  },
+  {
+    "id": 13,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many days are there in a standard leap year?",
+    "options": ["364", "365", "366", "367"],
+    "answer": "366",
+    "explanation": "A leap year adds February 29, bringing the total to 366 days."
+  },
+  {
+    "id": 14,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which ocean is the largest on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers about one-third of Earth's surface, making it the largest ocean."
+  },
+  {
+    "id": 15,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which animal is known as the 'Ship of the Desert'?",
+    "options": ["Horse", "Camel", "Donkey", "Llama"],
+    "answer": "Camel",
+    "explanation": "Camels are adapted to survive long journeys across hot, arid deserts with minimal water."
+  },
+  {
+    "id": 16,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many rings are on the Olympic flag?",
+    "options": ["4", "5", "6", "7"],
+    "answer": "5",
+    "explanation": "The five interlocking Olympic rings represent the union of the five inhabited continents."
+  },
+  {
+    "id": 17,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which instrument measures atmospheric pressure?",
+    "options": ["Thermometer", "Barometer", "Anemometer", "Hygrometer"],
+    "answer": "Barometer",
+    "explanation": "A barometer measures atmospheric pressure and helps forecast weather changes."
+  },
+  {
+    "id": 18,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "What is the currency of the United Kingdom?",
+    "options": ["Euro", "Dollar", "Pound Sterling", "Franc"],
+    "answer": "Pound Sterling",
+    "explanation": "The official currency of the United Kingdom is the Pound Sterling (GBP)."
+  },
+  {
+    "id": 19,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Pablo Picasso"],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 16th century; it hangs in the Louvre."
+  },
+  {
+    "id": 3,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "How many sides does a hexagon have?",
+    "options": ["Five", "Six", "Seven", "Eight"],
+    "answer": "Six",
+    "explanation": "A hexagon is a six-sided polygon with six interior angles."
+  },
+  {
+    "id": 20,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which country gifted the Statue of Liberty to the United States?",
+    "options": ["Spain", "United Kingdom", "France", "Italy"],
+    "answer": "France",
+    "explanation": "France gifted the Statue of Liberty to the United States, and it was dedicated in 1886."
+  },
+  {
+    "id": 21,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "In which city are the headquarters of the United Nations located?",
+    "options": ["Geneva", "New York City", "Vienna", "Brussels"],
+    "answer": "New York City",
+    "explanation": "The main headquarters of the United Nations is located in Manhattan, New York City."
+  },
+  {
+    "id": 22,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Who was the first woman to win a Nobel Prize?",
+    "options": ["Rosalind Franklin", "Marie Curie", "Ada Lovelace", "Jane Addams"],
+    "answer": "Marie Curie",
+    "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 (and later in Chemistry in 1911)."
+  },
+  {
+    "id": 23,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which chess piece can only move diagonally?",
+    "options": ["Rook", "Knight", "Bishop", "Queen"],
+    "answer": "Bishop",
+    "explanation": "A bishop moves any number of vacant squares diagonally on the chessboard."
+  },
+  {
+    "id": 24,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "What does the acronym 'UNESCO' stand for?",
+    "options": [
+      "United Nations Educational, Scientific and Cultural Organization",
+      "Universal Network for Environmental and Social Cooperation",
+      "United Nations Economic, Social and Civic Office",
+      "Union of National Education and Science Councils"
+    ],
+    "answer": "United Nations Educational, Scientific and Cultural Organization",
+    "explanation": "UNESCO is the UN agency dedicated to international cooperation in education, science, and culture."
+  },
+  {
+    "id": 25,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which language has the most native speakers in the world?",
+    "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
+    "answer": "Mandarin Chinese",
+    "explanation": "Mandarin Chinese has more native speakers than any other language globally."
+  },
+  {
+    "id": 26,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which metal is liquid at standard room temperature?",
+    "options": ["Gallium", "Mercury", "Lead", "Sodium"],
+    "answer": "Mercury",
+    "explanation": "Mercury melts at about -38.8°C, making it the only elemental metal liquid at standard room temperature."
+  },
+  {
+    "id": 27,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which treaty established the European Union in 1993?",
+    "options": ["Treaty of Rome", "Maastricht Treaty", "Lisbon Treaty", "Schengen Agreement"],
+    "answer": "Maastricht Treaty",
+    "explanation": "The Maastricht Treaty, signed in 1992 and effective November 1993, formally created the European Union."
+  },
+  {
+    "id": 28,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Who composed the 'Four Seasons' violin concertos?",
+    "options": ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Antonio Vivaldi", "George Frideric Handel"],
+    "answer": "Antonio Vivaldi",
+    "explanation": "Italian Baroque composer Antonio Vivaldi composed The Four Seasons around 1718–1720."
+  },
+  {
+    "id": 29,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which ancient wonder of the world was located in Alexandria, Egypt?",
+    "options": ["Hanging Gardens", "Colossus of Rhodes", "Lighthouse of Alexandria", "Temple of Artemis"],
+    "answer": "Lighthouse of Alexandria",
+    "explanation": "The Pharos (Lighthouse) of Alexandria guided sailors into Alexandria's harbor for centuries."
+  },
+  {
+    "id": 30,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "In what year was the Universal Declaration of Human Rights adopted by the UN General Assembly?",
+    "options": ["1945", "1948", "1951", "1955"],
+    "answer": "1948",
+    "explanation": "The UN General Assembly adopted the Universal Declaration of Human Rights on December 10, 1948."
+  },
+  {
+    "id": 31,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which architectural style is Notre-Dame de Paris primarily known for?",
+    "options": ["Baroque", "Neoclassical", "French Gothic", "Romanesque"],
+    "answer": "French Gothic",
+    "explanation": "Notre-Dame de Paris is one of the finest examples of French Gothic architecture, featuring flying buttresses and rib vaults."
+  },
+  {
+    "id": 32,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "What is the official motto of the International Olympic Committee?",
+    "options": [
+      "Stronger Together Forever",
+      "Faster, Higher, Stronger – Together",
+      "Peace Through Sport",
+      "Unity, Courage, Victory"
+    ],
+    "answer": "Faster, Higher, Stronger – Together",
+    "explanation": "In 2021, the IOC added 'Together' to its traditional Latin motto 'Citius, Altius, Fortius'."
+  },
+  {
+    "id": 33,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which economist wrote 'The Wealth of Nations' in 1776?",
+    "options": ["John Maynard Keynes", "David Ricardo", "Adam Smith", "Karl Marx"],
+    "answer": "Adam Smith",
+    "explanation": "Scottish economist Adam Smith published 'The Wealth of Nations' in 1776, a foundational work of modern economics."
+  },
+  {
+    "id": 34,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which museum houses the Rosetta Stone?",
+    "options": ["The Louvre", "The British Museum", "Egyptian Museum in Cairo", "Pergamon Museum"],
+    "answer": "The British Museum",
+    "explanation": "The Rosetta Stone has been on public display at the British Museum in London since 1802."
+  }
+]

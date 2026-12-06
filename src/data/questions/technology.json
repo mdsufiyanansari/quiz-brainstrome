@@ -1,0 +1,282 @@
+[
+  {
+    "id": 6,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "HyperTool Multi Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "HyperText Markup Language",
+    "explanation": "HTML is the standard markup language used to structure content on web pages."
+  },
+  {
+    "id": 11,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which CSS property changes text color?",
+    "options": ["font-style", "background-color", "color", "text-decoration"],
+    "answer": "color",
+    "explanation": "The CSS 'color' property sets the foreground color of text content."
+  },
+  {
+    "id": 57,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does URL stand for?",
+    "options": [
+      "Universal Reference Link",
+      "Uniform Resource Locator",
+      "Unified Routing Language",
+      "User Resource List"
+    ],
+    "answer": "Uniform Resource Locator",
+    "explanation": "A URL specifies the address and retrieval protocol for a resource on the internet."
+  },
+  {
+    "id": 58,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which file extension is standard for Cascading Style Sheets?",
+    "options": [".html", ".js", ".css", ".xml"],
+    "answer": ".css",
+    "explanation": "Stylesheet files written in Cascading Style Sheets use the .css extension."
+  },
+  {
+    "id": 59,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does Wi-Fi enable devices to do?",
+    "options": [
+      "Charge batteries wirelessly",
+      "Connect to a network wirelessly",
+      "Increase CPU clock speed",
+      "Encrypt hard drives"
+    ],
+    "answer": "Connect to a network wirelessly",
+    "explanation": "Wi-Fi uses radio waves based on IEEE 802.11 standards for wireless local networking."
+  },
+  {
+    "id": 60,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which device is primarily used to route data packets between different computer networks?",
+    "options": ["Printer", "Router", "Monitor", "Scanner"],
+    "answer": "Router",
+    "explanation": "A router forwards data packets between networks and assigns/manages local traffic."
+  },
+  {
+    "id": 61,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does USB stand for?",
+    "options": [
+      "Universal Serial Bus",
+      "Unified System Board",
+      "Ultra Speed Bridge",
+      "User Storage Block"
+    ],
+    "answer": "Universal Serial Bus",
+    "explanation": "USB (Universal Serial Bus) is an industry standard for cables, connectors, and data/power communication."
+  },
+  {
+    "id": 62,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which protocol adds encryption (TLS/SSL) to standard HTTP traffic?",
+    "options": ["FTP", "SMTP", "HTTPS", "SSH"],
+    "answer": "HTTPS",
+    "explanation": "HTTPS secures HTTP communication using Transport Layer Security (TLS)."
+  },
+  {
+    "id": 63,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Public Data File",
+      "Printed Design Form",
+      "Personal Digital Folder"
+    ],
+    "answer": "Portable Document Format",
+    "explanation": "PDF stands for Portable Document Format, preserving document layout across devices."
+  },
+  {
+    "id": 7,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which method converts JSON text into a JavaScript value?",
+    "options": ["JSON.stringify()", "JSON.parse()", "Object.entries()", "JSON.object()"],
+    "answer": "JSON.parse()",
+    "explanation": "JSON.parse() parses a valid JSON string into the corresponding JavaScript object or value."
+  },
+  {
+    "id": 64,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which DNS record maps a domain name to an IPv4 address?",
+    "options": ["MX", "TXT", "A", "CNAME"],
+    "answer": "A",
+    "explanation": "An 'A' (Address) record maps a hostname to a 32-bit IPv4 address; 'AAAA' maps to IPv6."
+  },
+  {
+    "id": 65,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which default port does HTTPS use?",
+    "options": ["21", "80", "443", "8080"],
+    "answer": "443",
+    "explanation": "HTTPS uses TCP port 443 by default, whereas plain HTTP uses port 80."
+  },
+  {
+    "id": 66,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "In Git, which command creates a new local branch and switches to it immediately?",
+    "options": ["git branch new-feature", "git checkout -b new-feature", "git merge new-feature", "git init new-feature"],
+    "answer": "git checkout -b new-feature",
+    "explanation": "'git checkout -b <name>' (or 'git switch -c <name>') creates and checks out the new branch."
+  },
+  {
+    "id": 67,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "What is the primary purpose of a CDN (Content Delivery Network)?",
+    "options": [
+      "Compile backend source code",
+      "Serve cached assets from edge servers closer to users",
+      "Replace relational databases",
+      "Manage local Git repositories"
+    ],
+    "answer": "Serve cached assets from edge servers closer to users",
+    "explanation": "CDNs reduce latency by distributing static and edge content across geographically distributed servers."
+  },
+  {
+    "id": 68,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which HTTP method is idempotent and typically used to replace a resource completely?",
+    "options": ["POST", "PUT", "CONNECT", "PATCH"],
+    "answer": "PUT",
+    "explanation": "PUT replaces the target resource with the request payload and is defined as idempotent."
+  },
+  {
+    "id": 69,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "What does CORS stand for in web security?",
+    "options": [
+      "Cross-Origin Resource Sharing",
+      "Core Object Routing Service",
+      "Client Origin Request Security",
+      "Cached Origin Response System"
+    ],
+    "answer": "Cross-Origin Resource Sharing",
+    "explanation": "CORS is an HTTP-header mechanism allowing servers to specify which origins may access their resources."
+  },
+  {
+    "id": 70,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which storage technology uses NAND flash memory and has no moving mechanical parts?",
+    "options": ["HDD", "SSD", "Optical Disc", "Magnetic Tape"],
+    "answer": "SSD",
+    "explanation": "Solid-State Drives (SSDs) store data on NAND flash memory chips rather than spinning magnetic platters."
+  },
+  {
+    "id": 8,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which HTTP status code means Not Found?",
+    "options": ["200", "301", "404", "500"],
+    "answer": "404",
+    "explanation": "HTTP 404 indicates that the server could not find the requested resource."
+  },
+  {
+    "id": 71,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which HTTP status code indicates the server is acting as a gateway and received an invalid response upstream?",
+    "options": ["500", "502", "503", "504"],
+    "answer": "502",
+    "explanation": "HTTP 502 Bad Gateway means a proxy or gateway received an invalid response from an upstream server."
+  },
+  {
+    "id": 72,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "What is the main advantage of HTTP/2 multiplexing over HTTP/1.1?",
+    "options": [
+      "Eliminates TLS encryption overhead",
+      "Sends multiple requests and responses concurrently over a single TCP connection",
+      "Replaces TCP with ICMP packets",
+      "Removes the need for DNS resolution"
+    ],
+    "answer": "Sends multiple requests and responses concurrently over a single TCP connection",
+    "explanation": "HTTP/2 multiplexes interleaved streams over one TCP connection, reducing application-layer head-of-line blocking."
+  },
+  {
+    "id": 73,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which cryptographic protocol uses public/private key pairs to establish a shared secret without sending the private key?",
+    "options": ["Symmetric AES only", "Diffie-Hellman key exchange", "CRC32 checksum", "Base64 encoding"],
+    "answer": "Diffie-Hellman key exchange",
+    "explanation": "Diffie-Hellman enables two parties to derive a shared secret over an insecure channel using asymmetric math."
+  },
+  {
+    "id": 74,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "In Docker, what does a multi-stage build primarily optimize?",
+    "options": [
+      "CPU clock throttling inside containers",
+      "Final image size by discarding build-time tools",
+      "Automatic Kubernetes pod autoscaling",
+      "DNS caching across bridge networks"
+    ],
+    "answer": "Final image size by discarding build-time tools",
+    "explanation": "Multi-stage Dockerfiles copy only compiled artifacts into a minimal runtime stage, keeping final images small and secure."
+  },
+  {
+    "id": 75,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which Web API allows running heavy JavaScript computations on a background thread separate from the UI thread?",
+    "options": ["localStorage", "Web Workers", "IntersectionObserver", "History API"],
+    "answer": "Web Workers",
+    "explanation": "Web Workers execute scripts in background threads so long tasks do not block the browser's main UI thread."
+  },
+  {
+    "id": 76,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "What does the 'HttpOnly' flag on a browser cookie prevent?",
+    "options": [
+      "Sending the cookie over HTTPS",
+      "Accessing the cookie via client-side JavaScript (document.cookie)",
+      "Storing the cookie across browser restarts",
+      "Automatic cookie expiration"
+    ],
+    "answer": "Accessing the cookie via client-side JavaScript (document.cookie)",
+    "explanation": "HttpOnly cookies cannot be read by JavaScript, helping mitigate session theft via XSS."
+  },
+  {
+    "id": 77,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "In OAuth 2.0, why is PKCE (Proof Key for Code Exchange) used with public clients like SPAs and mobile apps?",
+    "options": [
+      "To compress JWT access tokens",
+      "To prevent authorization code interception attacks",
+      "To bypass user consent screens",
+      "To store refresh tokens in URL fragments"
+    ],
+    "answer": "To prevent authorization code interception attacks",
+    "explanation": "PKCE binds the authorization request to the token exchange using a dynamic code verifier and challenge."
+  }
+]

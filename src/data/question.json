@@ -1,0 +1,3852 @@
+[
+  {
+    "id": 1,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which is the largest planet in our solar system?",
+    "options": [
+      "Earth",
+      "Jupiter",
+      "Saturn",
+      "Neptune"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest planet in our solar system, with a diameter more than 11 times that of Earth."
+  },
+  {
+    "id": 2,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "What is the capital of Japan?",
+    "options": [
+      "Seoul",
+      "Beijing",
+      "Tokyo",
+      "Bangkok"
+    ],
+    "answer": "Tokyo",
+    "explanation": "Tokyo has served as the capital city of Japan since 1868."
+  },
+  {
+    "id": 3,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "How many sides does a hexagon have?",
+    "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "answer": "Six",
+    "explanation": "A hexagon is a six-sided polygon with six interior angles."
+  },
+  {
+    "id": 4,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "Plants take in carbon dioxide and water, using sunlight to produce glucose and release oxygen."
+  },
+  {
+    "id": 5,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the SI unit of electric current?",
+    "options": [
+      "Volt",
+      "Ohm",
+      "Ampere",
+      "Watt"
+    ],
+    "answer": "Ampere",
+    "explanation": "Electric current is measured in amperes (A), equal to one coulomb of charge per second."
+  },
+  {
+    "id": 6,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "HyperTool Multi Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": "HyperText Markup Language",
+    "explanation": "HTML is the standard markup language used to structure content on web pages."
+  },
+  {
+    "id": 7,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which method converts JSON text into a JavaScript value?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "Object.entries()",
+      "JSON.object()"
+    ],
+    "answer": "JSON.parse()",
+    "explanation": "JSON.parse() parses a valid JSON string into the corresponding JavaScript object or value."
+  },
+  {
+    "id": 8,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which HTTP status code means Not Found?",
+    "options": [
+      "200",
+      "301",
+      "404",
+      "500"
+    ],
+    "answer": "404",
+    "explanation": "HTTP 404 indicates that the server could not find the requested resource."
+  },
+  {
+    "id": 9,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "What number comes next in the sequence: 2, 4, 6, 8, ...?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": "10",
+    "explanation": "Each term increases by 2, so 8 + 2 = 10."
+  },
+  {
+    "id": 10,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "A book costs ₹120 after a 20% discount. What was its original price?",
+    "options": [
+      "₹140",
+      "₹144",
+      "₹150",
+      "₹160"
+    ],
+    "answer": "₹150",
+    "explanation": "₹120 is 80% of the original price, so 120 ÷ 0.8 = ₹150."
+  },
+  {
+    "id": 11,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which CSS property changes text color?",
+    "options": [
+      "font-style",
+      "background-color",
+      "color",
+      "text-decoration"
+    ],
+    "answer": "color",
+    "explanation": "The CSS 'color' property sets the foreground color of text content."
+  },
+  {
+    "id": 12,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which part of a eukaryotic cell contains most of its DNA?",
+    "options": [
+      "Ribosome",
+      "Nucleus",
+      "Cell membrane",
+      "Cytoplasm"
+    ],
+    "answer": "Nucleus",
+    "explanation": "Most genetic material (DNA) in eukaryotic cells is housed inside the membrane-bound nucleus."
+  },
+  {
+    "id": 13,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many days are there in a standard leap year?",
+    "options": [
+      "364",
+      "365",
+      "366",
+      "367"
+    ],
+    "answer": "366",
+    "explanation": "A leap year adds February 29, bringing the total to 366 days."
+  },
+  {
+    "id": 14,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which ocean is the largest on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "explanation": "The Pacific Ocean covers about one-third of Earth's surface, making it the largest ocean."
+  },
+  {
+    "id": 15,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which animal is known as the 'Ship of the Desert'?",
+    "options": [
+      "Horse",
+      "Camel",
+      "Donkey",
+      "Llama"
+    ],
+    "answer": "Camel",
+    "explanation": "Camels are adapted to survive long journeys across hot, arid deserts with minimal water."
+  },
+  {
+    "id": 16,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "How many rings are on the Olympic flag?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "5",
+    "explanation": "The five interlocking Olympic rings represent the union of the five inhabited continents."
+  },
+  {
+    "id": 17,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Which instrument measures atmospheric pressure?",
+    "options": [
+      "Thermometer",
+      "Barometer",
+      "Anemometer",
+      "Hygrometer"
+    ],
+    "answer": "Barometer",
+    "explanation": "A barometer measures atmospheric pressure and helps forecast weather changes."
+  },
+  {
+    "id": 18,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "What is the currency of the United Kingdom?",
+    "options": [
+      "Euro",
+      "Dollar",
+      "Pound Sterling",
+      "Franc"
+    ],
+    "answer": "Pound Sterling",
+    "explanation": "The official currency of the United Kingdom is the Pound Sterling (GBP)."
+  },
+  {
+    "id": 19,
+    "category": "General Knowledge",
+    "difficulty": "Easy",
+    "question": "Who painted the Mona Lisa?",
+    "options": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Pablo Picasso"
+    ],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Leonardo da Vinci painted the Mona Lisa in the early 16th century; it hangs in the Louvre."
+  },
+  {
+    "id": 20,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which country gifted the Statue of Liberty to the United States?",
+    "options": [
+      "Spain",
+      "United Kingdom",
+      "France",
+      "Italy"
+    ],
+    "answer": "France",
+    "explanation": "France gifted the Statue of Liberty to the United States, and it was dedicated in 1886."
+  },
+  {
+    "id": 21,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "In which city are the headquarters of the United Nations located?",
+    "options": [
+      "Geneva",
+      "New York City",
+      "Vienna",
+      "Brussels"
+    ],
+    "answer": "New York City",
+    "explanation": "The main headquarters of the United Nations is located in Manhattan, New York City."
+  },
+  {
+    "id": 22,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Who was the first woman to win a Nobel Prize?",
+    "options": [
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Ada Lovelace",
+      "Jane Addams"
+    ],
+    "answer": "Marie Curie",
+    "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 (and later in Chemistry in 1911)."
+  },
+  {
+    "id": 23,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which chess piece can only move diagonally?",
+    "options": [
+      "Rook",
+      "Knight",
+      "Bishop",
+      "Queen"
+    ],
+    "answer": "Bishop",
+    "explanation": "A bishop moves any number of vacant squares diagonally on the chessboard."
+  },
+  {
+    "id": 24,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "What does the acronym 'UNESCO' stand for?",
+    "options": [
+      "United Nations Educational, Scientific and Cultural Organization",
+      "Universal Network for Environmental and Social Cooperation",
+      "United Nations Economic, Social and Civic Office",
+      "Union of National Education and Science Councils"
+    ],
+    "answer": "United Nations Educational, Scientific and Cultural Organization",
+    "explanation": "UNESCO is the UN agency dedicated to international cooperation in education, science, and culture."
+  },
+  {
+    "id": 25,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which language has the most native speakers in the world?",
+    "options": [
+      "English",
+      "Spanish",
+      "Mandarin Chinese",
+      "Hindi"
+    ],
+    "answer": "Mandarin Chinese",
+    "explanation": "Mandarin Chinese has more native speakers than any other language globally."
+  },
+  {
+    "id": 26,
+    "category": "General Knowledge",
+    "difficulty": "Medium",
+    "question": "Which metal is liquid at standard room temperature?",
+    "options": [
+      "Gallium",
+      "Mercury",
+      "Lead",
+      "Sodium"
+    ],
+    "answer": "Mercury",
+    "explanation": "Mercury melts at about -38.8°C, making it the only elemental metal liquid at standard room temperature."
+  },
+  {
+    "id": 27,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which treaty established the European Union in 1993?",
+    "options": [
+      "Treaty of Rome",
+      "Maastricht Treaty",
+      "Lisbon Treaty",
+      "Schengen Agreement"
+    ],
+    "answer": "Maastricht Treaty",
+    "explanation": "The Maastricht Treaty, signed in 1992 and effective November 1993, formally created the European Union."
+  },
+  {
+    "id": 28,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Who composed the 'Four Seasons' violin concertos?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart",
+      "Antonio Vivaldi",
+      "George Frideric Handel"
+    ],
+    "answer": "Antonio Vivaldi",
+    "explanation": "Italian Baroque composer Antonio Vivaldi composed The Four Seasons around 1718–1720."
+  },
+  {
+    "id": 29,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which ancient wonder of the world was located in Alexandria, Egypt?",
+    "options": [
+      "Hanging Gardens",
+      "Colossus of Rhodes",
+      "Lighthouse of Alexandria",
+      "Temple of Artemis"
+    ],
+    "answer": "Lighthouse of Alexandria",
+    "explanation": "The Pharos (Lighthouse) of Alexandria guided sailors into Alexandria's harbor for centuries."
+  },
+  {
+    "id": 30,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "In what year was the Universal Declaration of Human Rights adopted by the UN General Assembly?",
+    "options": [
+      "1945",
+      "1948",
+      "1951",
+      "1955"
+    ],
+    "answer": "1948",
+    "explanation": "The UN General Assembly adopted the Universal Declaration of Human Rights on December 10, 1948."
+  },
+  {
+    "id": 31,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which architectural style is Notre-Dame de Paris primarily known for?",
+    "options": [
+      "Baroque",
+      "Neoclassical",
+      "French Gothic",
+      "Romanesque"
+    ],
+    "answer": "French Gothic",
+    "explanation": "Notre-Dame de Paris is one of the finest examples of French Gothic architecture, featuring flying buttresses and rib vaults."
+  },
+  {
+    "id": 32,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "What is the official motto of the International Olympic Committee?",
+    "options": [
+      "Stronger Together Forever",
+      "Faster, Higher, Stronger – Together",
+      "Peace Through Sport",
+      "Unity, Courage, Victory"
+    ],
+    "answer": "Faster, Higher, Stronger – Together",
+    "explanation": "In 2021, the IOC added 'Together' to its traditional Latin motto 'Citius, Altius, Fortius'."
+  },
+  {
+    "id": 33,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which economist wrote 'The Wealth of Nations' in 1776?",
+    "options": [
+      "John Maynard Keynes",
+      "David Ricardo",
+      "Adam Smith",
+      "Karl Marx"
+    ],
+    "answer": "Adam Smith",
+    "explanation": "Scottish economist Adam Smith published 'The Wealth of Nations' in 1776, a foundational work of modern economics."
+  },
+  {
+    "id": 34,
+    "category": "General Knowledge",
+    "difficulty": "Hard",
+    "question": "Which museum houses the Rosetta Stone?",
+    "options": [
+      "The Louvre",
+      "The British Museum",
+      "Egyptian Museum in Cairo",
+      "Pergamon Museum"
+    ],
+    "answer": "The British Museum",
+    "explanation": "The Rosetta Stone has been on public display at the British Museum in London since 1802."
+  },
+  {
+    "id": 35,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What is the chemical symbol for water?",
+    "options": [
+      "O2",
+      "H2O",
+      "CO2",
+      "HO2"
+    ],
+    "answer": "H2O",
+    "explanation": "Each water molecule consists of two hydrogen atoms bonded to one oxygen atom."
+  },
+  {
+    "id": 36,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Earth"
+    ],
+    "answer": "Mercury",
+    "explanation": "Mercury is the innermost planet in our solar system."
+  },
+  {
+    "id": 37,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which organ pumps blood throughout the human body?",
+    "options": [
+      "Lungs",
+      "Liver",
+      "Heart",
+      "Kidney"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that circulates blood through the circulatory system."
+  },
+  {
+    "id": 38,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What force keeps planets orbiting around the Sun?",
+    "options": [
+      "Magnetism",
+      "Friction",
+      "Gravity",
+      "Nuclear force"
+    ],
+    "answer": "Gravity",
+    "explanation": "Gravitational attraction between the Sun and the planets keeps them in orbital motion."
+  },
+  {
+    "id": 39,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "At what temperature does pure water boil at standard sea-level pressure?",
+    "options": [
+      "90°C",
+      "100°C",
+      "110°C",
+      "120°C"
+    ],
+    "answer": "100°C",
+    "explanation": "At 1 atmosphere of pressure, pure water boils at 100°C (212°F)."
+  },
+  {
+    "id": 40,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which gas makes up approximately 78% of Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": "Nitrogen",
+    "explanation": "Earth's dry atmosphere is roughly 78% nitrogen, 21% oxygen, and 1% other gases."
+  },
+  {
+    "id": 41,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "What part of a plant anchors it in the soil and absorbs water?",
+    "options": [
+      "Leaf",
+      "Stem",
+      "Root",
+      "Petal"
+    ],
+    "answer": "Root",
+    "explanation": "Roots anchor the plant and absorb water and dissolved minerals from the soil."
+  },
+  {
+    "id": 42,
+    "category": "Science",
+    "difficulty": "Easy",
+    "question": "Which vitamin is primarily produced when human skin is exposed to sunlight?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "answer": "Vitamin D",
+    "explanation": "UVB rays from sunlight trigger Vitamin D synthesis in the skin."
+  },
+  {
+    "id": 43,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Gd",
+      "Ag",
+      "Au",
+      "Go"
+    ],
+    "answer": "Au",
+    "explanation": "The symbol Au comes from the Latin word for gold, 'aurum'."
+  },
+  {
+    "id": 44,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which organelle is known as the powerhouse of the cell because it generates ATP?",
+    "options": [
+      "Golgi apparatus",
+      "Mitochondrion",
+      "Lysosome",
+      "Endoplasmic reticulum"
+    ],
+    "answer": "Mitochondrion",
+    "explanation": "Mitochondria perform cellular respiration to produce most of the cell's ATP energy."
+  },
+  {
+    "id": 45,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What is the pH value of a neutral aqueous solution at 25°C?",
+    "options": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "answer": "7",
+    "explanation": "On the pH scale (0–14), 7 is neutral; values below 7 are acidic and above 7 are basic."
+  },
+  {
+    "id": 46,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which law states that an object remains at rest or in uniform motion unless acted upon by a net force?",
+    "options": [
+      "Newton's First Law",
+      "Newton's Second Law",
+      "Newton's Third Law",
+      "Hooke's Law"
+    ],
+    "answer": "Newton's First Law",
+    "explanation": "Newton's First Law of Motion describes inertia: velocity stays constant without a net external force."
+  },
+  {
+    "id": 47,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "Which blood cells are responsible for carrying oxygen from the lungs to tissues?",
+    "options": [
+      "White blood cells",
+      "Platelets",
+      "Red blood cells",
+      "Plasma cells"
+    ],
+    "answer": "Red blood cells",
+    "explanation": "Red blood cells contain hemoglobin, which binds and transports oxygen throughout the body."
+  },
+  {
+    "id": 48,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What phenomenon causes the sky to appear blue during a clear day?",
+    "options": [
+      "Refraction",
+      "Rayleigh scattering",
+      "Doppler effect",
+      "Total internal reflection"
+    ],
+    "answer": "Rayleigh scattering",
+    "explanation": "Shorter blue wavelengths of sunlight scatter more strongly off atmospheric molecules than longer red wavelengths."
+  },
+  {
+    "id": 49,
+    "category": "Science",
+    "difficulty": "Medium",
+    "question": "What subatomic particle determines the atomic number and identity of an element?",
+    "options": [
+      "Neutron",
+      "Electron",
+      "Proton",
+      "Positron"
+    ],
+    "answer": "Proton",
+    "explanation": "The number of protons in an atom's nucleus defines its atomic number and chemical element."
+  },
+  {
+    "id": 50,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "3.0 × 10^6 m/s",
+      "3.0 × 10^8 m/s",
+      "1.5 × 10^8 m/s",
+      "3.0 × 10^10 m/s"
+    ],
+    "answer": "3.0 × 10^8 m/s",
+    "explanation": "Light travels in a vacuum at exactly 299,792,458 meters per second, approximately 3.0 × 10^8 m/s."
+  },
+  {
+    "id": 51,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which enzyme unwinds the DNA double helix during DNA replication?",
+    "options": [
+      "DNA polymerase",
+      "Helicase",
+      "Ligase",
+      "Primase"
+    ],
+    "answer": "Helicase",
+    "explanation": "DNA helicase breaks hydrogen bonds between base pairs to separate the two strands at the replication fork."
+  },
+  {
+    "id": 52,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which thermodynamic principle states that the total entropy of an isolated system can never decrease over time?",
+    "options": [
+      "Zeroth Law",
+      "First Law",
+      "Second Law",
+      "Third Law"
+    ],
+    "answer": "Second Law",
+    "explanation": "The Second Law of Thermodynamics states that entropy in an isolated system tends to increase or remain constant."
+  },
+  {
+    "id": 53,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which noble gas has the atomic number 18?",
+    "options": [
+      "Neon",
+      "Argon",
+      "Krypton",
+      "Xenon"
+    ],
+    "answer": "Argon",
+    "explanation": "Argon (Ar) has 18 protons in its nucleus, placing it in Period 3, Group 18 of the periodic table."
+  },
+  {
+    "id": 54,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "What is the name of the process by which a solid transitions directly into a gas without becoming liquid?",
+    "options": [
+      "Deposition",
+      "Condensation",
+      "Sublimation",
+      "Vaporization"
+    ],
+    "answer": "Sublimation",
+    "explanation": "Sublimation is the direct phase transition from solid to gas, as seen with dry ice (solid CO2)."
+  },
+  {
+    "id": 55,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "In chemistry, what does Avogadro's constant (≈ 6.022 × 10^23) represent?",
+    "options": [
+      "Mass of one proton in grams",
+      "Number of constituent particles in one mole",
+      "Energy required to ionize one hydrogen atom",
+      "Number of electrons in one coulomb"
+    ],
+    "answer": "Number of constituent particles in one mole",
+    "explanation": "One mole of any substance contains approximately 6.022 × 10^23 elementary entities."
+  },
+  {
+    "id": 56,
+    "category": "Science",
+    "difficulty": "Hard",
+    "question": "Which particle carries the electromagnetic force in quantum electrodynamics?",
+    "options": [
+      "Gluon",
+      "Boson W",
+      "Photon",
+      "Graviton"
+    ],
+    "answer": "Photon",
+    "explanation": "The photon is the gauge boson that mediates electromagnetic interactions."
+  },
+  {
+    "id": 57,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does URL stand for?",
+    "options": [
+      "Universal Reference Link",
+      "Uniform Resource Locator",
+      "Unified Routing Language",
+      "User Resource List"
+    ],
+    "answer": "Uniform Resource Locator",
+    "explanation": "A URL specifies the address and retrieval protocol for a resource on the internet."
+  },
+  {
+    "id": 58,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which file extension is standard for Cascading Style Sheets?",
+    "options": [
+      ".html",
+      ".js",
+      ".css",
+      ".xml"
+    ],
+    "answer": ".css",
+    "explanation": "Stylesheet files written in Cascading Style Sheets use the .css extension."
+  },
+  {
+    "id": 59,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does Wi-Fi enable devices to do?",
+    "options": [
+      "Charge batteries wirelessly",
+      "Connect to a network wirelessly",
+      "Increase CPU clock speed",
+      "Encrypt hard drives"
+    ],
+    "answer": "Connect to a network wirelessly",
+    "explanation": "Wi-Fi uses radio waves based on IEEE 802.11 standards for wireless local networking."
+  },
+  {
+    "id": 60,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which device is primarily used to route data packets between different computer networks?",
+    "options": [
+      "Printer",
+      "Router",
+      "Monitor",
+      "Scanner"
+    ],
+    "answer": "Router",
+    "explanation": "A router forwards data packets between networks and assigns/manages local traffic."
+  },
+  {
+    "id": 61,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does USB stand for?",
+    "options": [
+      "Universal Serial Bus",
+      "Unified System Board",
+      "Ultra Speed Bridge",
+      "User Storage Block"
+    ],
+    "answer": "Universal Serial Bus",
+    "explanation": "USB (Universal Serial Bus) is an industry standard for cables, connectors, and data/power communication."
+  },
+  {
+    "id": 62,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "Which protocol adds encryption (TLS/SSL) to standard HTTP traffic?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "HTTPS",
+      "SSH"
+    ],
+    "answer": "HTTPS",
+    "explanation": "HTTPS secures HTTP communication using Transport Layer Security (TLS)."
+  },
+  {
+    "id": 63,
+    "category": "Technology",
+    "difficulty": "Easy",
+    "question": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Public Data File",
+      "Printed Design Form",
+      "Personal Digital Folder"
+    ],
+    "answer": "Portable Document Format",
+    "explanation": "PDF stands for Portable Document Format, preserving document layout across devices."
+  },
+  {
+    "id": 64,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which DNS record maps a domain name to an IPv4 address?",
+    "options": [
+      "MX",
+      "TXT",
+      "A",
+      "CNAME"
+    ],
+    "answer": "A",
+    "explanation": "An 'A' (Address) record maps a hostname to a 32-bit IPv4 address; 'AAAA' maps to IPv6."
+  },
+  {
+    "id": 65,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which default port does HTTPS use?",
+    "options": [
+      "21",
+      "80",
+      "443",
+      "8080"
+    ],
+    "answer": "443",
+    "explanation": "HTTPS uses TCP port 443 by default, whereas plain HTTP uses port 80."
+  },
+  {
+    "id": 66,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "In Git, which command creates a new local branch and switches to it immediately?",
+    "options": [
+      "git branch new-feature",
+      "git checkout -b new-feature",
+      "git merge new-feature",
+      "git init new-feature"
+    ],
+    "answer": "git checkout -b new-feature",
+    "explanation": "'git checkout -b <name>' (or 'git switch -c <name>') creates and checks out the new branch."
+  },
+  {
+    "id": 67,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "What is the primary purpose of a CDN (Content Delivery Network)?",
+    "options": [
+      "Compile backend source code",
+      "Serve cached assets from edge servers closer to users",
+      "Replace relational databases",
+      "Manage local Git repositories"
+    ],
+    "answer": "Serve cached assets from edge servers closer to users",
+    "explanation": "CDNs reduce latency by distributing static and edge content across geographically distributed servers."
+  },
+  {
+    "id": 68,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which HTTP method is idempotent and typically used to replace a resource completely?",
+    "options": [
+      "POST",
+      "PUT",
+      "CONNECT",
+      "PATCH"
+    ],
+    "answer": "PUT",
+    "explanation": "PUT replaces the target resource with the request payload and is defined as idempotent."
+  },
+  {
+    "id": 69,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "What does CORS stand for in web security?",
+    "options": [
+      "Cross-Origin Resource Sharing",
+      "Core Object Routing Service",
+      "Client Origin Request Security",
+      "Cached Origin Response System"
+    ],
+    "answer": "Cross-Origin Resource Sharing",
+    "explanation": "CORS is an HTTP-header mechanism allowing servers to specify which origins may access their resources."
+  },
+  {
+    "id": 70,
+    "category": "Technology",
+    "difficulty": "Medium",
+    "question": "Which storage technology uses NAND flash memory and has no moving mechanical parts?",
+    "options": [
+      "HDD",
+      "SSD",
+      "Optical Disc",
+      "Magnetic Tape"
+    ],
+    "answer": "SSD",
+    "explanation": "Solid-State Drives (SSDs) store data on NAND flash memory chips rather than spinning magnetic platters."
+  },
+  {
+    "id": 71,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which HTTP status code indicates the server is acting as a gateway and received an invalid response upstream?",
+    "options": [
+      "500",
+      "502",
+      "503",
+      "504"
+    ],
+    "answer": "502",
+    "explanation": "HTTP 502 Bad Gateway means a proxy or gateway received an invalid response from an upstream server."
+  },
+  {
+    "id": 72,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "What is the main advantage of HTTP/2 multiplexing over HTTP/1.1?",
+    "options": [
+      "Eliminates TLS encryption overhead",
+      "Sends multiple requests and responses concurrently over a single TCP connection",
+      "Replaces TCP with ICMP packets",
+      "Removes the need for DNS resolution"
+    ],
+    "answer": "Sends multiple requests and responses concurrently over a single TCP connection",
+    "explanation": "HTTP/2 multiplexes interleaved streams over one TCP connection, reducing application-layer head-of-line blocking."
+  },
+  {
+    "id": 73,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which cryptographic protocol uses public/private key pairs to establish a shared secret without sending the private key?",
+    "options": [
+      "Symmetric AES only",
+      "Diffie-Hellman key exchange",
+      "CRC32 checksum",
+      "Base64 encoding"
+    ],
+    "answer": "Diffie-Hellman key exchange",
+    "explanation": "Diffie-Hellman enables two parties to derive a shared secret over an insecure channel using asymmetric math."
+  },
+  {
+    "id": 74,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "In Docker, what does a multi-stage build primarily optimize?",
+    "options": [
+      "CPU clock throttling inside containers",
+      "Final image size by discarding build-time tools",
+      "Automatic Kubernetes pod autoscaling",
+      "DNS caching across bridge networks"
+    ],
+    "answer": "Final image size by discarding build-time tools",
+    "explanation": "Multi-stage Dockerfiles copy only compiled artifacts into a minimal runtime stage, keeping final images small and secure."
+  },
+  {
+    "id": 75,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "Which Web API allows running heavy JavaScript computations on a background thread separate from the UI thread?",
+    "options": [
+      "localStorage",
+      "Web Workers",
+      "IntersectionObserver",
+      "History API"
+    ],
+    "answer": "Web Workers",
+    "explanation": "Web Workers execute scripts in background threads so long tasks do not block the browser's main UI thread."
+  },
+  {
+    "id": 76,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "What does the 'HttpOnly' flag on a browser cookie prevent?",
+    "options": [
+      "Sending the cookie over HTTPS",
+      "Accessing the cookie via client-side JavaScript (document.cookie)",
+      "Storing the cookie across browser restarts",
+      "Automatic cookie expiration"
+    ],
+    "answer": "Accessing the cookie via client-side JavaScript (document.cookie)",
+    "explanation": "HttpOnly cookies cannot be read by JavaScript, helping mitigate session theft via XSS."
+  },
+  {
+    "id": 77,
+    "category": "Technology",
+    "difficulty": "Hard",
+    "question": "In OAuth 2.0, why is PKCE (Proof Key for Code Exchange) used with public clients like SPAs and mobile apps?",
+    "options": [
+      "To compress JWT access tokens",
+      "To prevent authorization code interception attacks",
+      "To bypass user consent screens",
+      "To store refresh tokens in URL fragments"
+    ],
+    "answer": "To prevent authorization code interception attacks",
+    "explanation": "PKCE binds the authorization request to the token exchange using a dynamic code verifier and challenge."
+  },
+  {
+    "id": 78,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "If all roses are flowers and some flowers fade quickly, which statement must be true?",
+    "options": [
+      "All roses fade quickly",
+      "All flowers are roses",
+      "Every rose is a flower",
+      "No flowers fade quickly"
+    ],
+    "answer": "Every rose is a flower",
+    "explanation": "From 'all roses are flowers', it logically follows that every rose is a flower."
+  },
+  {
+    "id": 79,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Find the odd one out: Apple, Banana, Carrot, Mango.",
+    "options": [
+      "Apple",
+      "Banana",
+      "Carrot",
+      "Mango"
+    ],
+    "answer": "Carrot",
+    "explanation": "Apple, Banana, and Mango are fruits, whereas Carrot is a root vegetable."
+  },
+  {
+    "id": 80,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "What letter comes next: A, C, E, G, ...?",
+    "options": [
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "answer": "I",
+    "explanation": "The pattern skips one letter each time (A, C, E, G, I)."
+  },
+  {
+    "id": 81,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "A clock shows 3:00. What is the smaller angle between the hour and minute hands?",
+    "options": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "answer": "90°",
+    "explanation": "At 3:00, the minute hand points to 12 and the hour hand points to 3, forming a 90° right angle."
+  },
+  {
+    "id": 82,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "If 'CAT' is coded as 3-1-20, how is 'DOG' coded using alphabet positions?",
+    "options": [
+      "4-15-7",
+      "4-14-7",
+      "3-15-7",
+      "4-15-8"
+    ],
+    "answer": "4-15-7",
+    "explanation": "D is the 4th letter, O is the 15th, and G is the 7th."
+  },
+  {
+    "id": 83,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Which number completes the series: 5, 10, 20, 40, ...?",
+    "options": [
+      "60",
+      "70",
+      "80",
+      "100"
+    ],
+    "answer": "80",
+    "explanation": "Each term is multiplied by 2: 40 × 2 = 80."
+  },
+  {
+    "id": 84,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Maya is taller than Liam, and Liam is taller than Noah. Who is the shortest?",
+    "options": [
+      "Maya",
+      "Liam",
+      "Noah",
+      "Cannot be determined"
+    ],
+    "answer": "Noah",
+    "explanation": "Since Maya > Liam > Noah in height, Noah is the shortest."
+  },
+  {
+    "id": 85,
+    "category": "Reasoning",
+    "difficulty": "Easy",
+    "question": "Book is to Reading as Fork is to:",
+    "options": [
+      "Writing",
+      "Eating",
+      "Cooking",
+      "Drawing"
+    ],
+    "answer": "Eating",
+    "explanation": "A book is a tool used for reading, just as a fork is a utensil used for eating."
+  },
+  {
+    "id": 86,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "What number comes next in the sequence: 1, 1, 2, 3, 5, 8, 13, ...?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "24"
+    ],
+    "answer": "21",
+    "explanation": "In the Fibonacci sequence, each number is the sum of the two preceding ones: 8 + 13 = 21."
+  },
+  {
+    "id": 87,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "A person walks 4 km North, then turns right and walks 3 km East. How far are they from the starting point?",
+    "options": [
+      "5 km",
+      "6 km",
+      "7 km",
+      "1 km"
+    ],
+    "answer": "5 km",
+    "explanation": "By the Pythagorean theorem, √(4² + 3²) = √(16 + 9) = 5 km."
+  },
+  {
+    "id": 88,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?",
+    "options": [
+      "1 minute",
+      "5 minutes",
+      "20 minutes",
+      "100 minutes"
+    ],
+    "answer": "5 minutes",
+    "explanation": "Each machine makes 1 widget in 5 minutes, so 100 machines working simultaneously take 5 minutes for 100 widgets."
+  },
+  {
+    "id": 89,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "Pointing to a photograph, Alex says, 'He is the only son of my father's father.' Who is in the photograph?",
+    "options": [
+      "Alex's brother",
+      "Alex's uncle",
+      "Alex's father",
+      "Alex's grandfather"
+    ],
+    "answer": "Alex's father",
+    "explanation": "Alex's father's father is Alex's paternal grandfather; his only son is Alex's father."
+  },
+  {
+    "id": 90,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "Find the missing number: 3, 9, 27, 81, ...?",
+    "options": [
+      "162",
+      "216",
+      "243",
+      "324"
+    ],
+    "answer": "243",
+    "explanation": "Each number is multiplied by 3: 81 × 3 = 243."
+  },
+  {
+    "id": 91,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "In a row of 25 students, Priya is 9th from the left. What is her position from the right?",
+    "options": [
+      "15th",
+      "16th",
+      "17th",
+      "18th"
+    ],
+    "answer": "17th",
+    "explanation": "Position from right = 25 - 9 + 1 = 17th."
+  },
+  {
+    "id": 92,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "question": "If today is Wednesday, what day of the week will it be 45 days from today?",
+    "options": [
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Saturday",
+    "explanation": "45 mod 7 = 3 days. Three days after Wednesday is Saturday."
+  },
+  {
+    "id": 93,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "What number comes next: 2, 6, 12, 20, 30, 42, ...?",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "60"
+    ],
+    "answer": "56",
+    "explanation": "The pattern is n(n + 1): 1×2, 2×3, 3×4, 4×5, 5×6, 6×7, so next is 7×8 = 56."
+  },
+  {
+    "id": 94,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Which statement is logically equivalent to: 'If it rains, the match is canceled'?",
+    "options": [
+      "If it does not rain, the match is not canceled",
+      "If the match is canceled, it rained",
+      "If the match is not canceled, it did not rain",
+      "It rains if and only if the match is canceled"
+    ],
+    "answer": "If the match is not canceled, it did not rain",
+    "explanation": "An implication (P → Q) is logically equivalent to its contrapositive (¬Q → ¬P)."
+  },
+  {
+    "id": 95,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "A snail climbs 3 m up a 10 m wall during the day and slips 2 m down at night. On which day does it reach the top?",
+    "options": [
+      "7th day",
+      "8th day",
+      "9th day",
+      "10th day"
+    ],
+    "answer": "8th day",
+    "explanation": "After 7 full days and nights it is at 7 m. On the 8th day it climbs 3 m to reach 10 m before slipping."
+  },
+  {
+    "id": 96,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "In a group of 40 people, 24 like coffee, 18 like tea, and 6 like neither. How many like both?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": "8",
+    "explanation": "People liking at least one = 40 - 6 = 34. Both = 24 + 18 - 34 = 8."
+  },
+  {
+    "id": 97,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "You have 8 identical-looking coins, one of which is slightly heavier. Using a balance scale, what is the minimum number of weighings guaranteed to find it?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "explanation": "Weigh 3 vs 3. If unequal, weigh 1 vs 1 from the heavier 3; if equal, weigh the remaining 2 coins (1 vs 1)."
+  },
+  {
+    "id": 98,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Find the next term: 4, 9, 25, 49, 121, ...?",
+    "options": [
+      "144",
+      "169",
+      "196",
+      "225"
+    ],
+    "answer": "169",
+    "explanation": "These are squares of consecutive prime numbers: 2², 3², 5², 7², 11², so next is 13² = 169."
+  },
+  {
+    "id": 99,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Two trains 120 m and 180 m long run in opposite directions at 54 km/h and 36 km/h. How long do they take to cross each other completely?",
+    "options": [
+      "10 seconds",
+      "12 seconds",
+      "15 seconds",
+      "18 seconds"
+    ],
+    "answer": "12 seconds",
+    "explanation": "Relative speed = 54 + 36 = 90 km/h = 25 m/s. Total distance = 120 + 180 = 300 m. Time = 300 / 25 = 12 s."
+  },
+  {
+    "id": 100,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "question": "Three switches outside a closed room control three bulbs inside. You may enter the room only once. How can you identify all three switches?",
+    "options": [
+      "Flip all three switches at once",
+      "Leave one on, turn one on for 5 minutes then off, and leave one off",
+      "Toggle each switch rapidly three times",
+      "It is impossible in a single visit"
+    ],
+    "answer": "Leave one on, turn one on for 5 minutes then off, and leave one off",
+    "explanation": "Inside the room: the lit bulb matches the ON switch, the warm unlit bulb matches the recently turned-off switch, and the cool unlit bulb matches the untouched switch."
+  },
+  {
+    "id": 101,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does CPU stand for?",
+    "options": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Core Program Utility",
+      "Central Power Unit"
+    ],
+    "answer": "Central Processing Unit",
+    "explanation": "The CPU executes instructions that make up a computer program."
+  },
+  {
+    "id": 102,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "How many bits are in one byte?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": "8",
+    "explanation": "A standard byte consists of 8 bits, capable of representing 256 distinct values."
+  },
+  {
+    "id": 103,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which data structure follows the Last-In, First-Out (LIFO) principle?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Linked List",
+      "Hash Table"
+    ],
+    "answer": "Stack",
+    "explanation": "In a stack, the most recently pushed element is the first one popped."
+  },
+  {
+    "id": 104,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which number system uses only the digits 0 and 1?",
+    "options": [
+      "Decimal",
+      "Octal",
+      "Binary",
+      "Hexadecimal"
+    ],
+    "answer": "Binary",
+    "explanation": "Binary is a base-2 numeral system consisting solely of bits 0 and 1."
+  },
+  {
+    "id": 105,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which data structure follows the First-In, First-Out (FIFO) principle?",
+    "options": [
+      "Stack",
+      "Tree",
+      "Queue",
+      "Graph"
+    ],
+    "answer": "Queue",
+    "explanation": "In a queue, elements are removed in the exact order they were inserted."
+  },
+  {
+    "id": 106,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What does RAM stand for?",
+    "options": [
+      "Readily Available Memory",
+      "Random Access Memory",
+      "Rapid Allocation Module",
+      "Read Access Memory"
+    ],
+    "answer": "Random Access Memory",
+    "explanation": "RAM is volatile main memory allowing fast read and write access in any order."
+  },
+  {
+    "id": 107,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What is the decimal value of the binary number 1010?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": "10",
+    "explanation": "1010 in binary equals (1×8) + (0×4) + (1×2) + (0×1) = 10."
+  },
+  {
+    "id": 108,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Which logic gate outputs true only when both inputs are true?",
+    "options": [
+      "OR",
+      "XOR",
+      "AND",
+      "NAND"
+    ],
+    "answer": "AND",
+    "explanation": "An AND gate produces 1 if and only if all of its inputs are 1."
+  },
+  {
+    "id": 109,
+    "category": "Computer Science",
+    "difficulty": "Easy",
+    "question": "What is a primary key in a relational database table?",
+    "options": [
+      "A password used to encrypt the table",
+      "A column or set of columns that uniquely identifies each row",
+      "A backup copy of the database",
+      "An index on text fields only"
+    ],
+    "answer": "A column or set of columns that uniquely identifies each row",
+    "explanation": "A primary key uniquely identifies every record in a relational table and cannot contain NULL."
+  },
+  {
+    "id": 110,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Binary search halves the remaining search space on each comparison, yielding O(log n) worst-case time."
+  },
+  {
+    "id": 111,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which tree traversal visits the left subtree, then the root, then the right subtree?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level-order"
+    ],
+    "answer": "Inorder",
+    "explanation": "Inorder traversal (Left → Root → Right) yields sorted values on a Binary Search Tree."
+  },
+  {
+    "id": 112,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which graph traversal algorithm uses a queue and explores nodes level by level?",
+    "options": [
+      "Depth-First Search (DFS)",
+      "Breadth-First Search (BFS)",
+      "Topological Sort",
+      "Kruskal's Algorithm"
+    ],
+    "answer": "Breadth-First Search (BFS)",
+    "explanation": "BFS uses a FIFO queue to visit all neighbors at depth d before moving to depth d + 1."
+  },
+  {
+    "id": 113,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What is the average-case time complexity of hash table lookup with a good hash function?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Hash tables compute a bucket index in constant time, giving O(1) expected lookup."
+  },
+  {
+    "id": 114,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "In operating systems, what is a deadlock?",
+    "options": [
+      "A process waiting indefinitely because resources are held in a circular wait",
+      "A CPU cache miss during context switching",
+      "An infinite loop inside a single thread",
+      "Memory fragmentation on disk"
+    ],
+    "answer": "A process waiting indefinitely because resources are held in a circular wait",
+    "explanation": "Deadlock occurs when two or more processes block forever waiting for resources held by each other."
+  },
+  {
+    "id": 115,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which sorting algorithm guarantees O(n log n) worst-case time complexity and is stable?",
+    "options": [
+      "Quick Sort",
+      "Merge Sort",
+      "Selection Sort",
+      "Bubble Sort"
+    ],
+    "answer": "Merge Sort",
+    "explanation": "Merge Sort always divides and merges in O(n log n) time while preserving relative order of equal elements."
+  },
+  {
+    "id": 116,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "What does ACID stand for in database transactions?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Integrity, Distribution",
+      "Async, Concurrent, Indexed, Distributed",
+      "Atomic, Cached, Isolated, Durable"
+    ],
+    "answer": "Atomicity, Consistency, Isolation, Durability",
+    "explanation": "ACID properties guarantee reliable execution of database transactions even during failures or concurrency."
+  },
+  {
+    "id": 117,
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Which CPU scheduling algorithm can cause starvation for long processes if short jobs keep arriving?",
+    "options": [
+      "Round Robin",
+      "First-Come, First-Served",
+      "Shortest Job First",
+      "Priority-free FIFO"
+    ],
+    "answer": "Shortest Job First",
+    "explanation": "Shortest Job First (SJF) continually prioritizes shorter jobs, potentially starving long-running processes."
+  },
+  {
+    "id": 118,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which theorem states that a distributed data store can simultaneously provide at most two of Consistency, Availability, and Partition Tolerance?",
+    "options": [
+      "Amdahl's Law",
+      "CAP Theorem",
+      "Little's Law",
+      "Rice's Theorem"
+    ],
+    "answer": "CAP Theorem",
+    "explanation": "Brewer's CAP Theorem proves that during a network partition, a distributed system must trade off consistency or availability."
+  },
+  {
+    "id": 119,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Why does Dijkstra's algorithm fail to guarantee shortest paths when negative edge weights exist?",
+    "options": [
+      "It requires the graph to be a tree",
+      "Once a vertex is finalized as visited, a negative edge later cannot shorten it",
+      "Priority queues cannot store negative integers",
+      "It only works on undirected graphs"
+    ],
+    "answer": "Once a vertex is finalized as visited, a negative edge later cannot shorten it",
+    "explanation": "Dijkstra greedily assumes path distances only grow; negative edges violate this monotonicity."
+  },
+  {
+    "id": 120,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "What is the tight amortized time complexity of a sequence of m Union-Find operations using path compression and union by rank?",
+    "options": [
+      "O(m log n)",
+      "O(m α(n))",
+      "O(m √n)",
+      "O(m n)"
+    ],
+    "answer": "O(m α(n))",
+    "explanation": "With both optimizations, Disjoint Set Union runs in O(m α(n)), where α is the inverse Ackermann function."
+  },
+  {
+    "id": 121,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which problem was proven undecidable by Alan Turing in 1936?",
+    "options": [
+      "Traveling Salesman Problem",
+      "Halting Problem",
+      "Boolean Satisfiability (SAT)",
+      "Graph Coloring"
+    ],
+    "answer": "Halting Problem",
+    "explanation": "Turing proved no general algorithm can decide for all program-input pairs whether the program eventually halts."
+  },
+  {
+    "id": 122,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "In virtual memory systems, what does a Translation Lookaside Buffer (TLB) cache?",
+    "options": [
+      "Recently fetched disk sectors",
+      "Recent virtual-to-physical page number translations",
+      "CPU branch prediction targets",
+      "Open file descriptors per process"
+    ],
+    "answer": "Recent virtual-to-physical page number translations",
+    "explanation": "The TLB is a fast hardware cache inside the MMU that speeds up virtual memory address translation."
+  },
+  {
+    "id": 123,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which concurrency anomaly happens when two transactions read the same value, compute updates, and one overwrites the other's commit?",
+    "options": [
+      "Phantom read",
+      "Lost update",
+      "Deadlock",
+      "Thrashing"
+    ],
+    "answer": "Lost update",
+    "explanation": "A lost update occurs when concurrent read-modify-write cycles overwrite each other without proper locking or optimistic concurrency control."
+  },
+  {
+    "id": 124,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "What is the minimum number of comparisons needed to sort 5 arbitrary elements in the worst case?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "Since log2(5!) = log2(120) ≈ 6.91, at least 7 comparisons are required (and achievable via Ford-Johnson merge-insertion)."
+  },
+  {
+    "id": 125,
+    "category": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Which type of B-Tree variant stores all row pointers/values only in leaf nodes linked sequentially for fast range scans?",
+    "options": [
+      "Red-Black Tree",
+      "B+ Tree",
+      "AVL Tree",
+      "Trie"
+    ],
+    "answer": "B+ Tree",
+    "explanation": "Databases commonly use B+ Trees because internal nodes only store keys while linked leaf nodes hold values for efficient range queries."
+  },
+  {
+    "id": 126,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which keyword declares a block-scoped variable whose value cannot be reassigned?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "static"
+    ],
+    "answer": "const",
+    "explanation": "'const' creates a block-scoped binding that cannot be reassigned after initialization."
+  },
+  {
+    "id": 127,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which operator checks both value and data type equality without type coercion?",
+    "options": [
+      "==",
+      "===",
+      "=",
+      "!="
+    ],
+    "answer": "===",
+    "explanation": "The strict equality operator (===) compares both value and type without implicit coercion."
+  },
+  {
+    "id": 128,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which array method adds one or more elements to the end of an array and returns the new length?",
+    "options": [
+      "pop()",
+      "shift()",
+      "push()",
+      "unshift()"
+    ],
+    "answer": "push()",
+    "explanation": "Array.prototype.push() appends elements to the end of an array."
+  },
+  {
+    "id": 129,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "What is the result of typeof [] in JavaScript?",
+    "options": [
+      "\"array\"",
+      "\"object\"",
+      "\"list\"",
+      "\"undefined\""
+    ],
+    "answer": "\"object\"",
+    "explanation": "Arrays are specialized objects in JavaScript, so typeof [] returns 'object'; use Array.isArray() to test for arrays."
+  },
+  {
+    "id": 130,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which syntax creates a template literal allowing embedded expressions?",
+    "options": [
+      "Single quotes ' '",
+      "Double quotes \" \"",
+      "Backticks ` `",
+      "Angle brackets < >"
+    ],
+    "answer": "Backticks ` `",
+    "explanation": "Backticks (`...`) support multi-line strings and `${expression}` interpolation."
+  },
+  {
+    "id": 131,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which DOM method selects the first element matching a CSS selector?",
+    "options": [
+      "document.getElement()",
+      "document.querySelector()",
+      "document.select()",
+      "document.findAll()"
+    ],
+    "answer": "document.querySelector()",
+    "explanation": "document.querySelector() returns the first Element within the document matching the specified CSS selector."
+  },
+  {
+    "id": 132,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "What does NaN stand for in JavaScript?",
+    "options": [
+      "Null and None",
+      "Not a Number",
+      "New Array Node",
+      "No Assigned Name"
+    ],
+    "answer": "Not a Number",
+    "explanation": "NaN represents an invalid or unrepresentable numeric result."
+  },
+  {
+    "id": 133,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which method converts a JavaScript object into a JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.encode()",
+      "Object.toJSON()"
+    ],
+    "answer": "JSON.stringify()",
+    "explanation": "JSON.stringify() serializes a JavaScript value into a JSON-formatted string."
+  },
+  {
+    "id": 134,
+    "category": "JavaScript",
+    "difficulty": "Easy",
+    "question": "Which array method returns a new array containing only elements that pass a test function?",
+    "options": [
+      "map()",
+      "forEach()",
+      "filter()",
+      "reduce()"
+    ],
+    "answer": "filter()",
+    "explanation": "filter() creates a shallow-copied array containing elements for which the predicate returns truthy."
+  },
+  {
+    "id": 135,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What is a closure in JavaScript?",
+    "options": [
+      "A syntax error when braces are unclosed",
+      "A function bundled together with references to its lexical outer scope",
+      "A method that immediately terminates a loop",
+      "A private class constructor"
+    ],
+    "answer": "A function bundled together with references to its lexical outer scope",
+    "explanation": "A closure gives an inner function continued access to variables from its enclosing lexical scope even after the outer function returns."
+  },
+  {
+    "id": 136,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "Which operator returns its right-hand operand only when the left-hand operand is null or undefined?",
+    "options": [
+      "||",
+      "&&",
+      "??",
+      "?:"
+    ],
+    "answer": "??",
+    "explanation": "The nullish coalescing operator (??) falls back only for null or undefined, preserving 0, false, and ''."
+  },
+  {
+    "id": 137,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What are the three possible states of a JavaScript Promise?",
+    "options": [
+      "start, running, finished",
+      "pending, fulfilled, rejected",
+      "waiting, resolved, failed",
+      "open, closed, errored"
+    ],
+    "answer": "pending, fulfilled, rejected",
+    "explanation": "A Promise starts as pending and settles into either fulfilled or rejected."
+  },
+  {
+    "id": 138,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What does event.stopPropagation() do in the DOM?",
+    "options": [
+      "Prevents the browser's default action such as form submission",
+      "Stops the event from bubbling or capturing further up/down the DOM tree",
+      "Removes all event listeners on the document",
+      "Cancels pending fetch requests"
+    ],
+    "answer": "Stops the event from bubbling or capturing further up/down the DOM tree",
+    "explanation": "stopPropagation() halts further propagation in the capturing and bubbling phases; preventDefault() cancels default browser behavior."
+  },
+  {
+    "id": 139,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What does Promise.allSettled(promises) resolve with?",
+    "options": [
+      "Only the first fulfilled promise value",
+      "Rejects immediately if any single promise rejects",
+      "An array of outcome objects describing whether each promise fulfilled or rejected",
+      "A boolean indicating all promises succeeded"
+    ],
+    "answer": "An array of outcome objects describing whether each promise fulfilled or rejected",
+    "explanation": "Promise.allSettled waits for every promise to settle and returns { status, value | reason } for each."
+  },
+  {
+    "id": 140,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "How does an arrow function handle the 'this' binding?",
+    "options": [
+      "It binds 'this' to the global window always",
+      "It inherits 'this' lexically from its enclosing scope",
+      "It binds 'this' dynamically at call time",
+      "It cannot access 'this' at all"
+    ],
+    "answer": "It inherits 'this' lexically from its enclosing scope",
+    "explanation": "Arrow functions do not create their own 'this'; they capture the 'this' value of the surrounding lexical context."
+  },
+  {
+    "id": 141,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "Which data structure guarantees unique values and preserves insertion order?",
+    "options": [
+      "Array",
+      "Set",
+      "WeakMap",
+      "Object"
+    ],
+    "answer": "Set",
+    "explanation": "A Set stores unique values (by SameValueZero equality) in insertion order."
+  },
+  {
+    "id": 142,
+    "category": "JavaScript",
+    "difficulty": "Medium",
+    "question": "What is the Temporal Dead Zone (TDZ) in JavaScript?",
+    "options": [
+      "Memory leaked by detached DOM nodes",
+      "The period between entering a block scope and a let/const variable's declaration being initialized",
+      "The delay before setTimeout executes",
+      "Time spent waiting for garbage collection"
+    ],
+    "answer": "The period between entering a block scope and a let/const variable's declaration being initialized",
+    "explanation": "Accessing a let or const binding in its TDZ throws a ReferenceError."
+  },
+  {
+    "id": 143,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "In the browser event loop, which queue has higher priority after the current call stack clears?",
+    "options": [
+      "setTimeout macrotask queue",
+      "Microtask queue (Promise callbacks, queueMicrotask)",
+      "requestAnimationFrame callback queue",
+      "Network I/O callback queue"
+    ],
+    "answer": "Microtask queue (Promise callbacks, queueMicrotask)",
+    "explanation": "The event loop drains the entire microtask queue after each task before picking the next macrotask or painting."
+  },
+  {
+    "id": 144,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does structuredClone(value) do that JSON.parse(JSON.stringify(value)) cannot?",
+    "options": [
+      "Clones functions and DOM nodes",
+      "Handles circular references, Date, Map, Set, and RegExp natively",
+      "Serializes prototype methods automatically",
+      "Mutates the original object in place"
+    ],
+    "answer": "Handles circular references, Date, Map, Set, and RegExp natively",
+    "explanation": "structuredClone performs a deep clone preserving circular references and built-in types like Date, Map, Set, and ArrayBuffer."
+  },
+  {
+    "id": 145,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What is the key difference between WeakMap and Map?",
+    "options": [
+      "WeakMap allows primitive keys while Map only allows objects",
+      "WeakMap holds weak references to object keys so unused keys can be garbage-collected",
+      "WeakMap preserves insertion order for iteration with .keys()",
+      "WeakMap is synchronized across Web Workers"
+    ],
+    "answer": "WeakMap holds weak references to object keys so unused keys can be garbage-collected",
+    "explanation": "WeakMap keys must be objects (or non-registered symbols) and do not prevent garbage collection; WeakMap is not enumerable."
+  },
+  {
+    "id": 146,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What will Object.is(NaN, NaN) and Object.is(+0, -0) return respectively?",
+    "options": [
+      "false, true",
+      "true, false",
+      "true, true",
+      "false, false"
+    ],
+    "answer": "true, false",
+    "explanation": "Unlike ===, Object.is treats NaN as equal to NaN (true) and distinguishes +0 from -0 (false)."
+  },
+  {
+    "id": 147,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does the AbortController API enable with fetch()?",
+    "options": [
+      "Automatic retry with exponential backoff",
+      "Canceling an in-flight fetch request via its AbortSignal",
+      "Streaming JSON chunks in reverse",
+      "Bypassing browser CORS preflight checks"
+    ],
+    "answer": "Canceling an in-flight fetch request via its AbortSignal",
+    "explanation": "Passing controller.signal to fetch lets controller.abort() cancel the pending request and reject with an AbortError."
+  },
+  {
+    "id": 148,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "Why are ES Modules (ESM) statically analyzable compared to CommonJS require()?",
+    "options": [
+      "ESM imports/exports must appear at the top level with static string specifiers",
+      "ESM runs exclusively on the server",
+      "ESM disables strict mode by default",
+      "ESM executes synchronously without parsing"
+    ],
+    "answer": "ESM imports/exports must appear at the top level with static string specifiers",
+    "explanation": "Static import/export syntax allows bundlers like Vite/Rollup to construct the module graph and perform tree-shaking at build time."
+  },
+  {
+    "id": 149,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "What does a JavaScript Proxy object allow you to do?",
+    "options": [
+      "Run scripts on a separate origin domain",
+      "Intercept and customize fundamental operations like property lookup, assignment, and function invocation",
+      "Compile JavaScript directly to WebAssembly",
+      "Encrypt object properties in memory"
+    ],
+    "answer": "Intercept and customize fundamental operations like property lookup, assignment, and function invocation",
+    "explanation": "Proxy wraps a target object with handler traps (get, set, has, apply, etc.) to customize behavior."
+  },
+  {
+    "id": 150,
+    "category": "JavaScript",
+    "difficulty": "Hard",
+    "question": "In JavaScript, what is the output of console.log(0.1 + 0.2 === 0.3)?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+    ],
+    "answer": "false",
+    "explanation": "IEEE 754 binary floating-point representation makes 0.1 + 0.2 equal 0.30000000000000004, which is not strictly equal to 0.3."
+  },
+  {
+    "id": 151,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword defines a function in Python?",
+    "options": [
+      "function",
+      "def",
+      "func",
+      "lambda"
+    ],
+    "answer": "def",
+    "explanation": "Python uses the 'def' keyword followed by the function name and parentheses to define functions."
+  },
+  {
+    "id": 152,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which built-in function returns the number of items in a list or string?",
+    "options": [
+      "count()",
+      "size()",
+      "len()",
+      "length()"
+    ],
+    "answer": "len()",
+    "explanation": "len(obj) returns the length (number of items) of sequences and collections in Python."
+  },
+  {
+    "id": 153,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "How are code blocks grouped in Python?",
+    "options": [
+      "Curly braces { }",
+      "Indentation",
+      "Parentheses ( )",
+      "begin and end keywords"
+    ],
+    "answer": "Indentation",
+    "explanation": "Python uses consistent whitespace indentation to delimit blocks of code."
+  },
+  {
+    "id": 154,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which data type in Python is ordered and immutable?",
+    "options": [
+      "list",
+      "dict",
+      "tuple",
+      "set"
+    ],
+    "answer": "tuple",
+    "explanation": "A tuple is an ordered sequence whose elements cannot be modified after creation."
+  },
+  {
+    "id": 155,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "What is the result of 7 // 2 in Python?",
+    "options": [
+      "3.5",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": "3",
+    "explanation": "The // operator performs floor division, returning the integer quotient 3."
+  },
+  {
+    "id": 156,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which symbol begins a single-line comment in Python?",
+    "options": [
+      "//",
+      "/*",
+      "#",
+      "--"
+    ],
+    "answer": "#",
+    "explanation": "In Python, anything following '#' on a line is treated as a comment."
+  },
+  {
+    "id": 157,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which method adds a single element to the end of a Python list?",
+    "options": [
+      "add()",
+      "push()",
+      "append()",
+      "insert_end()"
+    ],
+    "answer": "append()",
+    "explanation": "list.append(x) adds item x to the end of the list in place."
+  },
+  {
+    "id": 158,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "What does bool(\"\") evaluate to in Python?",
+    "options": [
+      "True",
+      "False",
+      "None",
+      "Error"
+    ],
+    "answer": "False",
+    "explanation": "An empty string is falsy in Python, so bool('') returns False."
+  },
+  {
+    "id": 159,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to handle exceptions raised in a try block?",
+    "options": [
+      "catch",
+      "except",
+      "rescue",
+      "handle"
+    ],
+    "answer": "except",
+    "explanation": "Python uses try ... except blocks to catch and handle exceptions."
+  },
+  {
+    "id": 160,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does [x * 2 for x in range(4)] produce?",
+    "options": [
+      "[0, 2, 4, 6]",
+      "[2, 4, 6, 8]",
+      "[0, 2, 4, 6, 8]",
+      "(0, 2, 4, 6)"
+    ],
+    "answer": "[0, 2, 4, 6]",
+    "explanation": "range(4) yields 0, 1, 2, 3, so the list comprehension evaluates to [0, 2, 4, 6]."
+  },
+  {
+    "id": 161,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is the purpose of *args in a Python function definition?",
+    "options": [
+      "To unpack keyword arguments into a dictionary",
+      "To accept a variable number of positional arguments as a tuple",
+      "To mark all parameters as required",
+      "To pass pointers by reference"
+    ],
+    "answer": "To accept a variable number of positional arguments as a tuple",
+    "explanation": "*args collects any extra positional arguments passed to the function into a tuple."
+  },
+  {
+    "id": 162,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does dict.get(key, default) return if key is missing?",
+    "options": [
+      "Raises KeyError",
+      "Returns default",
+      "Inserts key automatically",
+      "Returns False always"
+    ],
+    "answer": "Returns default",
+    "explanation": "dict.get() safely returns the specified default (or None if omitted) without raising KeyError."
+  },
+  {
+    "id": 163,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does the 'with' statement (context manager) guarantee when opening a file?",
+    "options": [
+      "The file is loaded into GPU memory",
+      "The file is automatically closed when exiting the block, even if an error occurs",
+      "The file becomes read-only",
+      "The file is backed up to disk"
+    ],
+    "answer": "The file is automatically closed when exiting the block, even if an error occurs",
+    "explanation": "Context managers invoke __enter__ and __exit__, ensuring cleanup even on exceptions."
+  },
+  {
+    "id": 164,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is the difference between '==' and 'is' in Python?",
+    "options": [
+      "'==' compares object identity; 'is' compares values",
+      "'==' compares values; 'is' checks whether two references point to the exact same object",
+      "They are identical for all types",
+      "'is' only works on numbers"
+    ],
+    "answer": "'==' compares values; 'is' checks whether two references point to the exact same object",
+    "explanation": "'==' invokes equality (__eq__), whereas 'is' compares object identity (id(a) == id(b))."
+  },
+  {
+    "id": 165,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "Which slice expression reverses a Python string s?",
+    "options": [
+      "s[-1:0]",
+      "s[::-1]",
+      "s[0:-1]",
+      "s[::0]"
+    ],
+    "answer": "s[::-1]",
+    "explanation": "A step of -1 with omitted start and stop slices from the end to the beginning, reversing the sequence."
+  },
+  {
+    "id": 166,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is a Python generator function?",
+    "options": [
+      "A function that generates random integers only",
+      "A function using 'yield' to produce values lazily one at a time",
+      "A class constructor with __new__",
+      "A function compiled to C extensions"
+    ],
+    "answer": "A function using 'yield' to produce values lazily one at a time",
+    "explanation": "Generators pause execution at each 'yield' and resume on next(), saving memory on large sequences."
+  },
+  {
+    "id": 167,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "Which standard library module provides Counter, defaultdict, and deque?",
+    "options": [
+      "itertools",
+      "functools",
+      "collections",
+      "operator"
+    ],
+    "answer": "collections",
+    "explanation": "The 'collections' module supplies specialized container datatypes including Counter, defaultdict, and deque."
+  },
+  {
+    "id": 168,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the classic pitfall of using a mutable default argument like def add_item(x, items=[]):",
+    "options": [
+      "Python raises a SyntaxError at compile time",
+      "The default list is created once at function definition time and shared across calls",
+      "The list is converted to a tuple automatically",
+      "It slows down garbage collection to O(n²)"
+    ],
+    "answer": "The default list is created once at function definition time and shared across calls",
+    "explanation": "Default arguments in Python are evaluated once when 'def' executes, so mutating a default list persists across calls; use None instead."
+  },
+  {
+    "id": 169,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What does the Global Interpreter Lock (GIL) in standard CPython do?",
+    "options": [
+      "Prevents running multiple processes with multiprocessing",
+      "Allows only one thread to execute Python bytecode at a time per interpreter process",
+      "Disables async/await coroutines",
+      "Locks all open files globally"
+    ],
+    "answer": "Allows only one thread to execute Python bytecode at a time per interpreter process",
+    "explanation": "CPython's GIL protects internal object reference counts, so CPU-bound Python threads don't run bytecode in parallel unless using multiprocessing or C extensions."
+  },
+  {
+    "id": 170,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "Which algorithm does Python use to resolve Method Resolution Order (MRO) in multiple inheritance?",
+    "options": [
+      "Depth-first left-to-right",
+      "C3 linearization",
+      "Breadth-first search",
+      "Topological random order"
+    ],
+    "answer": "C3 linearization",
+    "explanation": "Python uses C3 superclass linearization to produce a deterministic MRO preserving local precedence and monotonicity."
+  },
+  {
+    "id": 171,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What does defining __slots__ on a Python class primarily achieve?",
+    "options": [
+      "Makes all methods static",
+      "Avoids per-instance __dict__ creation, reducing memory footprint",
+      "Enables multiple inheritance automatically",
+      "Turns the class into an abstract base class"
+    ],
+    "answer": "Avoids per-instance __dict__ creation, reducing memory footprint",
+    "explanation": "__slots__ reserves fixed attribute storage per instance instead of a dynamic __dict__, saving significant memory for many instances."
+  },
+  {
+    "id": 172,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the purpose of functools.wraps inside a decorator?",
+    "options": [
+      "Caches return values using an LRU cache",
+      "Copies the wrapped function's metadata (__name__, __doc__, etc.) onto the wrapper",
+      "Executes the decorator asynchronously",
+      "Validates type annotations at runtime"
+    ],
+    "answer": "Copies the wrapped function's metadata (__name__, __doc__, etc.) onto the wrapper",
+    "explanation": "@functools.wraps preserves the original function's name, docstring, and __wrapped__ reference."
+  },
+  {
+    "id": 173,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "In Python, what makes an object a descriptor?",
+    "options": [
+      "Implementing __iter__ and __next__",
+      "Implementing at least one of __get__, __set__, or __delete__",
+      "Inheriting from dataclasses.dataclass",
+      "Defining __call__ on a metaclass"
+    ],
+    "answer": "Implementing at least one of __get__, __set__, or __delete__",
+    "explanation": "The descriptor protocol (__get__, __set__, __delete__) powers properties, bound methods, classmethod, and staticmethod."
+  },
+  {
+    "id": 174,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the key difference between copy.copy() and copy.deepcopy()?",
+    "options": [
+      "copy() copies nested mutable objects recursively; deepcopy() does not",
+      "copy() creates a shallow copy referencing the same nested objects; deepcopy() recursively copies nested objects",
+      "deepcopy() only works on dictionaries",
+      "copy() mutates the original list"
+    ],
+    "answer": "copy() creates a shallow copy referencing the same nested objects; deepcopy() recursively copies nested objects",
+    "explanation": "Shallow copy duplicates only the outer container, whereas deepcopy recursively clones all nested objects."
+  },
+  {
+    "id": 175,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "Which protocol allows custom classes to work with 'async with' statements?",
+    "options": [
+      "__enter__ and __exit__",
+      "__aenter__ and __aexit__",
+      "__await__ and __iter__",
+      "__async__ and __close__"
+    ],
+    "answer": "__aenter__ and __aexit__",
+    "explanation": "Asynchronous context managers implement awaitable __aenter__ and __aexit__ methods for use with 'async with'."
+  },
+  {
+    "id": 176,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is 15% of 200?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": "30",
+    "explanation": "15% of 200 = (15 / 100) × 200 = 30."
+  },
+  {
+    "id": 177,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the sum of interior angles in any triangle?",
+    "options": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "answer": "180°",
+    "explanation": "In Euclidean geometry, the three interior angles of a triangle always sum to 180°."
+  },
+  {
+    "id": 178,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the square root of 144?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "12",
+    "explanation": "12 × 12 = 144, so √144 = 12."
+  },
+  {
+    "id": 179,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Which is the smallest prime number?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "2 is the smallest (and only even) prime number, having exactly two positive divisors: 1 and 2."
+  },
+  {
+    "id": 180,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the perimeter of a square with side length 9 cm?",
+    "options": [
+      "18 cm",
+      "27 cm",
+      "36 cm",
+      "81 cm"
+    ],
+    "answer": "36 cm",
+    "explanation": "Perimeter of a square = 4 × side = 4 × 9 = 36 cm."
+  },
+  {
+    "id": 181,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Solve for x: 3x + 7 = 22",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "3x = 22 - 7 = 15, so x = 15 / 3 = 5."
+  },
+  {
+    "id": 182,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the value of 2^5?",
+    "options": [
+      "16",
+      "25",
+      "32",
+      "64"
+    ],
+    "answer": "32",
+    "explanation": "2^5 = 2 × 2 × 2 × 2 × 2 = 32."
+  },
+  {
+    "id": 183,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "What is the area of a triangle with base 10 cm and height 6 cm?",
+    "options": [
+      "16 cm²",
+      "30 cm²",
+      "60 cm²",
+      "120 cm²"
+    ],
+    "answer": "30 cm²",
+    "explanation": "Area of a triangle = (1/2) × base × height = 0.5 × 10 × 6 = 30 cm²."
+  },
+  {
+    "id": 184,
+    "category": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Which fraction is equivalent to 0.75?",
+    "options": [
+      "2/3",
+      "3/4",
+      "4/5",
+      "5/8"
+    ],
+    "answer": "3/4",
+    "explanation": "3 ÷ 4 = 0.75."
+  },
+  {
+    "id": 185,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the greatest common divisor (GCD) of 36 and 48?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "18"
+    ],
+    "answer": "12",
+    "explanation": "The factors of 36 are {1,2,3,4,6,9,12,18,36} and 48 are {1,2,3,4,6,8,12,16,24,48}; greatest is 12."
+  },
+  {
+    "id": 186,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "If a fair six-sided die is rolled once, what is the probability of rolling a number greater than 4?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "explanation": "Outcomes greater than 4 are {5, 6}, which is 2 out of 6 = 1/3."
+  },
+  {
+    "id": 187,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the value of log10(1000)?",
+    "options": [
+      "2",
+      "3",
+      "10",
+      "100"
+    ],
+    "answer": "3",
+    "explanation": "Since 10^3 = 1000, log10(1000) = 3."
+  },
+  {
+    "id": 188,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the slope of the line passing through (2, 3) and (6, 11)?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "explanation": "Slope m = (11 - 3) / (6 - 2) = 8 / 4 = 2."
+  },
+  {
+    "id": 189,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the sum of the first 10 positive integers (1 + 2 + ... + 10)?",
+    "options": [
+      "45",
+      "50",
+      "55",
+      "60"
+    ],
+    "answer": "55",
+    "explanation": "Using n(n + 1)/2 = 10 × 11 / 2 = 55."
+  },
+  {
+    "id": 190,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Factor the quadratic expression x² - 9:",
+    "options": [
+      "(x - 3)(x - 3)",
+      "(x + 3)(x - 3)",
+      "(x + 9)(x - 1)",
+      "(x + 3)(x + 3)"
+    ],
+    "answer": "(x + 3)(x - 3)",
+    "explanation": "By difference of squares a² - b² = (a + b)(a - b), x² - 9 = (x + 3)(x - 3)."
+  },
+  {
+    "id": 191,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the median of the dataset [14, 5, 9, 21, 7]?",
+    "options": [
+      "7",
+      "9",
+      "11.2",
+      "14"
+    ],
+    "answer": "9",
+    "explanation": "Sorted dataset is [5, 7, 9, 14, 21]; the middle value is 9."
+  },
+  {
+    "id": 192,
+    "category": "Mathematics",
+    "difficulty": "Medium",
+    "question": "What is the circumference of a circle with radius 7 cm (take π ≈ 22/7)?",
+    "options": [
+      "22 cm",
+      "44 cm",
+      "154 cm",
+      "14 cm"
+    ],
+    "answer": "44 cm",
+    "explanation": "Circumference = 2πr ≈ 2 × (22/7) × 7 = 44 cm."
+  },
+  {
+    "id": 193,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "What is the derivative of f(x) = 3x³ - 4x + 7 with respect to x?",
+    "options": [
+      "9x² - 4",
+      "3x² - 4",
+      "9x² - 4x",
+      "6x² - 4"
+    ],
+    "answer": "9x² - 4",
+    "explanation": "Using the power rule: d/dx(3x³) = 9x², d/dx(-4x) = -4, and d/dx(7) = 0."
+  },
+  {
+    "id": 194,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "How many distinct permutations can be formed from the letters of the word 'LEVEL'?",
+    "options": [
+      "20",
+      "30",
+      "60",
+      "120"
+    ],
+    "answer": "30",
+    "explanation": "5 letters with L repeated twice and E repeated twice: 5! / (2! × 2!) = 120 / 4 = 30."
+  },
+  {
+    "id": 195,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "What is the determinant of the 2×2 matrix [[4, 3], [2, 5]]?",
+    "options": [
+      "14",
+      "20",
+      "26",
+      "10"
+    ],
+    "answer": "14",
+    "explanation": "For [[a, b], [c, d]], det = ad - bc = (4 × 5) - (3 × 2) = 20 - 6 = 14."
+  },
+  {
+    "id": 196,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "What is the definite integral ∫₀² 3x² dx?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": "8",
+    "explanation": "An antiderivative of 3x² is x³. Evaluating from 0 to 2 gives 2³ - 0³ = 8."
+  },
+  {
+    "id": 197,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "What is the sum of the infinite geometric series 1 + 1/2 + 1/4 + 1/8 + ...?",
+    "options": [
+      "1.5",
+      "2",
+      "2.5",
+      "Diverges"
+    ],
+    "answer": "2",
+    "explanation": "For |r| < 1, sum S = a / (1 - r) = 1 / (1 - 0.5) = 2."
+  },
+  {
+    "id": 198,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "If sin(θ) = 3/5 and θ is in the first quadrant, what is cos(θ)?",
+    "options": [
+      "2/5",
+      "4/5",
+      "3/4",
+      "5/4"
+    ],
+    "answer": "4/5",
+    "explanation": "By sin²(θ) + cos²(θ) = 1, cos(θ) = √(1 - 9/25) = √(16/25) = 4/5."
+  },
+  {
+    "id": 199,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "What is the remainder when 2^10 is divided by 7?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "2",
+    "explanation": "Since 2^3 = 8 ≡ 1 (mod 7), 2^10 = (2^3)^3 × 2 ≡ 1^3 × 2 = 2 (mod 7)."
+  },
+  {
+    "id": 200,
+    "category": "Mathematics",
+    "difficulty": "Hard",
+    "question": "For what values of k does the quadratic equation x² + kx + 9 = 0 have exactly one real root?",
+    "options": [
+      "k = ±3",
+      "k = ±6",
+      "k = ±9",
+      "k = 0"
+    ],
+    "answer": "k = ±6",
+    "explanation": "A quadratic has one repeated real root when the discriminant b² - 4ac = 0: k² - 36 = 0 ⇒ k = ±6."
+  },
+  {
+    "id": 201,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who was the first President of the United States?",
+    "options": [
+      "Thomas Jefferson",
+      "John Adams",
+      "George Washington",
+      "Abraham Lincoln"
+    ],
+    "answer": "George Washington",
+    "explanation": "George Washington took office as the first U.S. President in 1789."
+  },
+  {
+    "id": 202,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "In which year did humans first land on the Moon during the Apollo 11 mission?",
+    "options": [
+      "1965",
+      "1969",
+      "1972",
+      "1975"
+    ],
+    "answer": "1969",
+    "explanation": "Neil Armstrong and Buzz Aldrin landed on the Moon on July 20, 1969."
+  },
+  {
+    "id": 203,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ancient civilization built the pyramids of Giza?",
+    "options": [
+      "Mesopotamian",
+      "Egyptian",
+      "Greek",
+      "Roman"
+    ],
+    "answer": "Egyptian",
+    "explanation": "The Great Pyramids of Giza were constructed during Egypt's Old Kingdom around 2560 BCE."
+  },
+  {
+    "id": 204,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "In which year did World War II end?",
+    "options": [
+      "1942",
+      "1944",
+      "1945",
+      "1948"
+    ],
+    "answer": "1945",
+    "explanation": "World War II ended in 1945 following the surrenders of Germany in May and Japan in September."
+  },
+  {
+    "id": 205,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who invented the movable-type printing press in Europe around 1440?",
+    "options": [
+      "Johannes Gutenberg",
+      "Galileo Galilei",
+      "Martin Luther",
+      "Isaac Newton"
+    ],
+    "answer": "Johannes Gutenberg",
+    "explanation": "Johannes Gutenberg's movable-type printing press revolutionized the spread of knowledge across Europe."
+  },
+  {
+    "id": 206,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which famous wall in Berlin fell in November 1989?",
+    "options": [
+      "Hadrian's Wall",
+      "Berlin Wall",
+      "Western Wall",
+      "Great Wall"
+    ],
+    "answer": "Berlin Wall",
+    "explanation": "The fall of the Berlin Wall on November 9, 1989 symbolized the end of the Cold War division of Germany."
+  },
+  {
+    "id": 207,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Who was the first Prime Minister of independent India?",
+    "options": [
+      "Mahatma Gandhi",
+      "Sardar Vallabhbhai Patel",
+      "Jawaharlal Nehru",
+      "B. R. Ambedkar"
+    ],
+    "answer": "Jawaharlal Nehru",
+    "explanation": "Jawaharlal Nehru served as India's first Prime Minister from 1947 until 1964."
+  },
+  {
+    "id": 208,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ship sank on its maiden voyage in April 1912 after hitting an iceberg?",
+    "options": [
+      "RMS Lusitania",
+      "RMS Titanic",
+      "HMHS Britannic",
+      "SS Andrea Doria"
+    ],
+    "answer": "RMS Titanic",
+    "explanation": "RMS Titanic struck an iceberg in the North Atlantic and sank on April 15, 1912."
+  },
+  {
+    "id": 209,
+    "category": "History",
+    "difficulty": "Easy",
+    "question": "Which ancient empire was centered in Rome and expanded across the Mediterranean?",
+    "options": [
+      "Persian Empire",
+      "Roman Empire",
+      "Byzantine Empire",
+      "Maurya Empire"
+    ],
+    "answer": "Roman Empire",
+    "explanation": "The Roman Empire dominated the Mediterranean basin, Western Europe, and parts of the Near East."
+  },
+  {
+    "id": 210,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "In what year was the Magna Carta sealed by King John of England?",
+    "options": [
+      "1066",
+      "1215",
+      "1348",
+      "1492"
+    ],
+    "answer": "1215",
+    "explanation": "King John sealed the Magna Carta at Runnymede in June 1215, limiting royal authority under law."
+  },
+  {
+    "id": 211,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which 14th–17th century European cultural movement marked a rebirth of classical art, science, and humanism?",
+    "options": [
+      "The Enlightenment",
+      "The Renaissance",
+      "The Industrial Revolution",
+      "The Reformation"
+    ],
+    "answer": "The Renaissance",
+    "explanation": "The Renaissance began in Italy in the 14th century and transformed European art, science, and philosophy."
+  },
+  {
+    "id": 212,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which South American civilization built Machu Picchu in the Andes Mountains?",
+    "options": [
+      "Maya",
+      "Aztec",
+      "Inca",
+      "Olmec"
+    ],
+    "answer": "Inca",
+    "explanation": "Machu Picchu was built by the Inca Empire in the 15th century in modern-day Peru."
+  },
+  {
+    "id": 213,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "In which year did the French Revolution begin with the storming of the Bastille?",
+    "options": [
+      "1776",
+      "1789",
+      "1799",
+      "1815"
+    ],
+    "answer": "1789",
+    "explanation": "Parisians stormed the Bastille fortress on July 14, 1789, sparking the French Revolution."
+  },
+  {
+    "id": 214,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which ancient trade network connected East Asia and the Mediterranean for centuries?",
+    "options": [
+      "Amber Road",
+      "Silk Road",
+      "Spice Strait",
+      "Trans-Saharan Trail"
+    ],
+    "answer": "Silk Road",
+    "explanation": "The Silk Road linked China, Central Asia, India, Persia, and the Mediterranean through overland and maritime routes."
+  },
+  {
+    "id": 215,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Who became the first democratically elected President of South Africa in 1994?",
+    "options": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Thabo Mbeki",
+      "Steve Biko"
+    ],
+    "answer": "Nelson Mandela",
+    "explanation": "After 27 years of imprisonment, Nelson Mandela won South Africa's first multiracial democratic election in 1994."
+  },
+  {
+    "id": 216,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which U.S. President issued the Emancipation Proclamation in 1863?",
+    "options": [
+      "Ulysses S. Grant",
+      "Andrew Jackson",
+      "Abraham Lincoln",
+      "James Buchanan"
+    ],
+    "answer": "Abraham Lincoln",
+    "explanation": "Abraham Lincoln issued the Emancipation Proclamation on January 1, 1863 during the American Civil War."
+  },
+  {
+    "id": 217,
+    "category": "History",
+    "difficulty": "Medium",
+    "question": "Which empire was ruled by Mansa Musa, famed for his 14th-century wealth and patronage of Timbuktu?",
+    "options": [
+      "Songhai Empire",
+      "Mali Empire",
+      "Ghana Empire",
+      "Ethiopian Empire"
+    ],
+    "answer": "Mali Empire",
+    "explanation": "Mansa Musa ruled the West African Mali Empire from roughly 1312 to 1337."
+  },
+  {
+    "id": 218,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1648 series of treaties ended the Thirty Years' War and helped establish Westphalian state sovereignty?",
+    "options": [
+      "Treaty of Utrecht",
+      "Peace of Westphalia",
+      "Congress of Vienna",
+      "Treaty of Tordesillas"
+    ],
+    "answer": "Peace of Westphalia",
+    "explanation": "Signed in Münster and Osnabrück in 1648, the Peace of Westphalia ended the Thirty Years' War."
+  },
+  {
+    "id": 219,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Who was the first Emperor of a unified China in 221 BCE?",
+    "options": [
+      "Emperor Wu of Han",
+      "Qin Shi Huang",
+      "Kublai Khan",
+      "Sun Yat-sen"
+    ],
+    "answer": "Qin Shi Huang",
+    "explanation": "Qin Shi Huang unified the Warring States in 221 BCE, standardized weights and script, and commissioned the Terracotta Army."
+  },
+  {
+    "id": 220,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1868 political transformation ended feudal shogunate rule and rapidly modernized Japan?",
+    "options": [
+      "Tokugawa Restoration",
+      "Meiji Restoration",
+      "Taisho Reform",
+      "Heian Revival"
+    ],
+    "answer": "Meiji Restoration",
+    "explanation": "The Meiji Restoration restored imperial rule in 1868 and launched Japan's rapid industrialization."
+  },
+  {
+    "id": 221,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which ancient Babylonian ruler promulgated one of the earliest surviving written legal codes?",
+    "options": [
+      "Nebuchadnezzar II",
+      "Hammurabi",
+      "Cyrus the Great",
+      "Ashurbanipal"
+    ],
+    "answer": "Hammurabi",
+    "explanation": "The Code of Hammurabi (c. 1750 BCE) inscribed 282 laws onto a basalt stele."
+  },
+  {
+    "id": 222,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "In 1494, which treaty divided newly encountered non-European lands between Spain and Portugal?",
+    "options": [
+      "Treaty of Tordesillas",
+      "Treaty of Zaragoza",
+      "Treaty of Paris",
+      "Treaty of Verdun"
+    ],
+    "answer": "Treaty of Tordesillas",
+    "explanation": "The 1494 Treaty of Tordesillas drew a meridian line splitting new territories between Castile and Portugal."
+  },
+  {
+    "id": 223,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which Indian emperor of the Maurya Dynasty embraced Buddhism after the Kalinga War and erected rock edicts?",
+    "options": [
+      "Chandragupta Maurya",
+      "Ashoka",
+      "Samudragupta",
+      "Harsha"
+    ],
+    "answer": "Ashoka",
+    "explanation": "Ashoka the Great renounced conquest after Kalinga (c. 261 BCE) and promoted dharma across South Asia."
+  },
+  {
+    "id": 224,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which 1919 treaty officially ended the state of war between Germany and the Allied Powers after WWI?",
+    "options": [
+      "Treaty of Brest-Litovsk",
+      "Treaty of Versailles",
+      "Treaty of Saint-Germain",
+      "Treaty of Sevres"
+    ],
+    "answer": "Treaty of Versailles",
+    "explanation": "Signed on June 28, 1919, the Treaty of Versailles imposed territorial and reparation terms on Germany."
+  },
+  {
+    "id": 225,
+    "category": "History",
+    "difficulty": "Hard",
+    "question": "Which Byzantine emperor commissioned the compilation of Roman law known as the Corpus Juris Civilis?",
+    "options": [
+      "Constantine I",
+      "Justinian I",
+      "Basil II",
+      "Heraclius"
+    ],
+    "answer": "Justinian I",
+    "explanation": "Emperor Justinian I ordered the codification of Roman law in the 530s CE, shaping European legal traditions."
+  },
+  {
+    "id": 226,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "How many continents are commonly recognized on Earth?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "The seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia."
+  },
+  {
+    "id": 227,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the largest continent by both area and population?",
+    "options": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America"
+    ],
+    "answer": "Asia",
+    "explanation": "Asia covers roughly 30% of Earth's land area and is home to more than half of the global population."
+  },
+  {
+    "id": 228,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "What is the capital city of France?",
+    "options": [
+      "Lyon",
+      "Marseille",
+      "Paris",
+      "Nice"
+    ],
+    "answer": "Paris",
+    "explanation": "Paris is the capital and largest city of France, located on the Seine River."
+  },
+  {
+    "id": 229,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the highest mountain above sea level on Earth?",
+    "options": [
+      "K2",
+      "Mount Kilimanjaro",
+      "Mount Everest",
+      "Kangchenjunga"
+    ],
+    "answer": "Mount Everest",
+    "explanation": "Mount Everest in the Himalayas reaches 8,848.86 meters above sea level."
+  },
+  {
+    "id": 230,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which imaginary line divides Earth into the Northern and Southern Hemispheres?",
+    "options": [
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Equator",
+      "International Date Line"
+    ],
+    "answer": "Equator",
+    "explanation": "The Equator lies at 0° latitude, separating the Northern and Southern Hemispheres."
+  },
+  {
+    "id": 231,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which country is both a country and a continent?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "Greenland",
+      "Madagascar"
+    ],
+    "answer": "Australia",
+    "explanation": "Australia is the smallest continent and the sixth-largest country by total area."
+  },
+  {
+    "id": 232,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the largest hot desert in the world?",
+    "options": [
+      "Gobi Desert",
+      "Kalahari Desert",
+      "Sahara Desert",
+      "Arabian Desert"
+    ],
+    "answer": "Sahara Desert",
+    "explanation": "The Sahara spans over 9 million square kilometers across North Africa."
+  },
+  {
+    "id": 233,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "In which country is the Amazon Rainforest primarily located?",
+    "options": [
+      "Colombia",
+      "Peru",
+      "Brazil",
+      "Venezuela"
+    ],
+    "answer": "Brazil",
+    "explanation": "About 60% of the Amazon Rainforest lies within Brazil."
+  },
+  {
+    "id": 234,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "What is the capital city of Canada?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "answer": "Ottawa",
+    "explanation": "Ottawa, in Ontario, is the federal capital of Canada."
+  },
+  {
+    "id": 235,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which river carries the largest volume of water by discharge in the world?",
+    "options": [
+      "Nile River",
+      "Amazon River",
+      "Yangtze River",
+      "Mississippi River"
+    ],
+    "answer": "Amazon River",
+    "explanation": "The Amazon River accounts for roughly one-fifth of all river water flowing into the oceans."
+  },
+  {
+    "id": 236,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which strait separates Europe (Spain) from Africa (Morocco)?",
+    "options": [
+      "Strait of Hormuz",
+      "Strait of Malacca",
+      "Strait of Gibraltar",
+      "Bering Strait"
+    ],
+    "answer": "Strait of Gibraltar",
+    "explanation": "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea."
+  },
+  {
+    "id": 237,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which country has the longest coastline in the world?",
+    "options": [
+      "Russia",
+      "Indonesia",
+      "Canada",
+      "Australia"
+    ],
+    "answer": "Canada",
+    "explanation": "Canada's coastline stretches over 202,000 kilometers, including its vast Arctic archipelago."
+  },
+  {
+    "id": 238,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "What is the capital city of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+    ],
+    "answer": "Canberra",
+    "explanation": "Canberra was chosen in 1908 as a compromise capital between Sydney and Melbourne."
+  },
+  {
+    "id": 239,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which mountain range separates Europe from Asia?",
+    "options": [
+      "Alps",
+      "Caucasus",
+      "Ural Mountains",
+      "Carpathians"
+    ],
+    "answer": "Ural Mountains",
+    "explanation": "The Ural Mountains run north-to-south through western Russia, forming a traditional boundary between Europe and Asia."
+  },
+  {
+    "id": 240,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which African country is completely surrounded by South Africa?",
+    "options": [
+      "Eswatini",
+      "Lesotho",
+      "Botswana",
+      "Namibia"
+    ],
+    "answer": "Lesotho",
+    "explanation": "Lesotho is an enclave country entirely encircled by South Africa."
+  },
+  {
+    "id": 241,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which body of water has such high salinity that humans float effortlessly in it?",
+    "options": [
+      "Caspian Sea",
+      "Dead Sea",
+      "Red Sea",
+      "Black Sea"
+    ],
+    "answer": "Dead Sea",
+    "explanation": "The Dead Sea is a hypersaline landlocked lake bordering Jordan, Israel, and the West Bank."
+  },
+  {
+    "id": 242,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "What is the smallest independent country in the world by land area?",
+    "options": [
+      "Monaco",
+      "San Marino",
+      "Vatican City",
+      "Liechtenstein"
+    ],
+    "answer": "Vatican City",
+    "explanation": "Vatican City covers roughly 0.49 square kilometers within Rome, Italy."
+  },
+  {
+    "id": 243,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "What is the deepest known point in Earth's oceans?",
+    "options": [
+      "Puerto Rico Trench",
+      "Java Trench",
+      "Challenger Deep (Mariana Trench)",
+      "Tonga Trench"
+    ],
+    "answer": "Challenger Deep (Mariana Trench)",
+    "explanation": "Challenger Deep in the western Pacific's Mariana Trench reaches nearly 11,000 meters deep."
+  },
+  {
+    "id": 244,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which is the only sea on Earth with no coastlines, bounded entirely by ocean currents?",
+    "options": [
+      "Aral Sea",
+      "Sargasso Sea",
+      "Coral Sea",
+      "Barents Sea"
+    ],
+    "answer": "Sargasso Sea",
+    "explanation": "Located in the North Atlantic Gyre, the Sargasso Sea is defined purely by four surrounding ocean currents."
+  },
+  {
+    "id": 245,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which country spans the most time zones when including its overseas territories?",
+    "options": [
+      "Russia",
+      "United States",
+      "France",
+      "United Kingdom"
+    ],
+    "answer": "France",
+    "explanation": "Due to overseas departments and territories across every ocean, France spans 12 time zones."
+  },
+  {
+    "id": 246,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which two countries are doubly landlocked (surrounded only by other landlocked countries)?",
+    "options": [
+      "Bolivia and Paraguay",
+      "Liechtenstein and Uzbekistan",
+      "Andorra and Bhutan",
+      "Nepal and Mongolia"
+    ],
+    "answer": "Liechtenstein and Uzbekistan",
+    "explanation": "Travelers from Liechtenstein or Uzbekistan must cross at least two international borders to reach an open ocean."
+  },
+  {
+    "id": 247,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Lake Baikal, the world's deepest freshwater lake, is located in which region?",
+    "options": [
+      "Kazakhstan",
+      "Siberia, Russia",
+      "Mongolia",
+      "Northern Canada"
+    ],
+    "answer": "Siberia, Russia",
+    "explanation": "Lake Baikal in southern Siberia reaches 1,642 meters deep and holds about 20% of Earth's unfrozen surface fresh water."
+  },
+  {
+    "id": 248,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which city is the only major metropolis transcontinental across both Europe and Asia across the Bosphorus?",
+    "options": [
+      "Baku",
+      "Tbilisi",
+      "Istanbul",
+      "Athens"
+    ],
+    "answer": "Istanbul",
+    "explanation": "Istanbul straddles the Bosphorus Strait, with historic districts on both the European and Asian sides."
+  },
+  {
+    "id": 249,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "At approximately 0° latitude and 0° longitude, where do the Equator and Prime Meridian intersect?",
+    "options": [
+      "Indian Ocean south of Sri Lanka",
+      "Gulf of Guinea in the Atlantic Ocean",
+      "Mediterranean Sea near Malta",
+      "Pacific Ocean near Ecuador"
+    ],
+    "answer": "Gulf of Guinea in the Atlantic Ocean",
+    "explanation": "The point (0°N, 0°E), nicknamed 'Null Island', lies in international waters of the Gulf of Guinea off West Africa."
+  },
+  {
+    "id": 250,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which South American capital city is the highest administrative capital in the world (around 3,640 m above sea level)?",
+    "options": [
+      "Quito",
+      "Bogotá",
+      "La Paz",
+      "Sucre"
+    ],
+    "answer": "La Paz",
+    "explanation": "La Paz, Bolivia's seat of government, sits at ~3,640 meters (11,942 ft), higher than Quito (~2,850 m)."
+  },
+  {
+    "id": 251,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which word is a synonym for 'happy'?",
+    "options": [
+      "Melancholy",
+      "Joyful",
+      "Furious",
+      "Anxious"
+    ],
+    "answer": "Joyful",
+    "explanation": "'Joyful' means feeling or expressing great happiness."
+  },
+  {
+    "id": 252,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which part of speech describes an action or state of being?",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Preposition"
+    ],
+    "answer": "Verb",
+    "explanation": "A verb expresses an action, occurrence, or state of being."
+  },
+  {
+    "id": 253,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Choose the correctly spelled word:",
+    "options": [
+      "Definately",
+      "Definitely",
+      "Definatly",
+      "Definetely"
+    ],
+    "answer": "Definitely",
+    "explanation": "'Definitely' is spelled with an 'i' after 'n' and 'e' after 't'."
+  },
+  {
+    "id": 254,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "What is the plural form of 'child'?",
+    "options": [
+      "Childs",
+      "Childes",
+      "Children",
+      "Childrens"
+    ],
+    "answer": "Children",
+    "explanation": "'Child' has an irregular plural form: 'children'."
+  },
+  {
+    "id": 255,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which word is an antonym for 'ancient'?",
+    "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Fossilized"
+    ],
+    "answer": "Modern",
+    "explanation": "'Modern' means relating to the present or recent times, the opposite of 'ancient'."
+  },
+  {
+    "id": 256,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Choose the correct article: 'She bought ___ umbrella before the rain started.'",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": "an",
+    "explanation": "Use 'an' before words starting with a vowel sound, such as 'umbrella'."
+  },
+  {
+    "id": 257,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Identify the adjective in the sentence: 'The quick fox jumped over the fence.'",
+    "options": [
+      "fox",
+      "quick",
+      "jumped",
+      "fence"
+    ],
+    "answer": "quick",
+    "explanation": "'Quick' modifies the noun 'fox', making it an adjective."
+  },
+  {
+    "id": 258,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "What is the past tense of the irregular verb 'go'?",
+    "options": [
+      "goed",
+      "gone",
+      "went",
+      "going"
+    ],
+    "answer": "went",
+    "explanation": "The simple past tense of 'go' is 'went' ('gone' is the past participle)."
+  },
+  {
+    "id": 259,
+    "category": "English",
+    "difficulty": "Easy",
+    "question": "Which punctuation mark ends a direct question?",
+    "options": [
+      "Period (.)",
+      "Comma (,)",
+      "Question mark (?)",
+      "Semicolon (;)"
+    ],
+    "answer": "Question mark (?)",
+    "explanation": "A question mark (?) terminates an interrogative sentence."
+  },
+  {
+    "id": 260,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither of the answers are correct.",
+      "Neither of the answers is correct.",
+      "Neither of the answer is correct.",
+      "Neither answers is correct."
+    ],
+    "answer": "Neither of the answers is correct.",
+    "explanation": "In formal English, 'neither' as a singular subject pronoun takes the singular verb 'is'."
+  },
+  {
+    "id": 261,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the idiom 'to hit the nail on the head' mean?",
+    "options": [
+      "To make a costly mistake",
+      "To describe or identify something with complete accuracy",
+      "To postpone a difficult task",
+      "To lose one's temper"
+    ],
+    "answer": "To describe or identify something with complete accuracy",
+    "explanation": "'Hitting the nail on the head' means getting straight to the exact point or truth."
+  },
+  {
+    "id": 262,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Which sentence uses 'its' and 'it's' correctly?",
+    "options": [
+      "Its going to rain, so grab it's cover.",
+      "It's going to rain, so grab its cover.",
+      "Its' going to rain, so grab its cover.",
+      "It's going to rain, so grab it's cover."
+    ],
+    "answer": "It's going to rain, so grab its cover.",
+    "explanation": "'It's' is the contraction of 'it is', while 'its' is the possessive pronoun."
+  },
+  {
+    "id": 263,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What literary device compares two unlike things directly WITHOUT using 'like' or 'as'?",
+    "options": [
+      "Simile",
+      "Metaphor",
+      "Alliteration",
+      "Onomatopoeia"
+    ],
+    "answer": "Metaphor",
+    "explanation": "A metaphor equates two unrelated things directly (e.g., 'Time is a thief'), unlike a simile which uses 'like' or 'as'."
+  },
+  {
+    "id": 264,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the word 'ephemeral' mean?",
+    "options": [
+      "Lasting for a very short time",
+      "Impossible to forget",
+      "Deeply mysterious",
+      "Overly extravagant"
+    ],
+    "answer": "Lasting for a very short time",
+    "explanation": "'Ephemeral' describes things that are fleeting or short-lived."
+  },
+  {
+    "id": 265,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Choose the right word: 'The new policy will strongly ___ employee productivity.'",
+    "options": [
+      "effect",
+      "affect",
+      "afflict",
+      "defect"
+    ],
+    "answer": "affect",
+    "explanation": "'Affect' is primarily a verb meaning to influence; 'effect' is typically a noun meaning the result."
+  },
+  {
+    "id": 266,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "Which sentence is written in the passive voice?",
+    "options": [
+      "The engineer fixed the bug.",
+      "The bug was fixed by the engineer.",
+      "The engineer is fixing the bug.",
+      "Fix the bug immediately."
+    ],
+    "answer": "The bug was fixed by the engineer.",
+    "explanation": "In passive voice, the subject ('the bug') receives the action ('was fixed')."
+  },
+  {
+    "id": 267,
+    "category": "English",
+    "difficulty": "Medium",
+    "question": "What does the prefix 'bene-' (as in benevolent, benefit) mean?",
+    "options": [
+      "Bad or harmful",
+      "Good or well",
+      "Against or opposite",
+      "Under or below"
+    ],
+    "answer": "Good or well",
+    "explanation": "From Latin 'bene', the prefix means 'good' or 'well'."
+  },
+  {
+    "id": 268,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "In which sentence is 'whom' used grammatically correctly?",
+    "options": [
+      "Whom wrote this specification?",
+      "To whom should I address the report?",
+      "Whom is leading the meeting today?",
+      "Tell me whom called earlier."
+    ],
+    "answer": "To whom should I address the report?",
+    "explanation": "'Whom' is the objective case used as the object of a verb or preposition ('to whom')."
+  },
+  {
+    "id": 269,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence demonstrates the English subjunctive mood for a hypothetical condition?",
+    "options": [
+      "If I was the manager, I would simplify the workflow.",
+      "If I were the manager, I would simplify the workflow.",
+      "If I am the manager, I will simplify the workflow.",
+      "When I was the manager, I simplified the workflow."
+    ],
+    "answer": "If I were the manager, I would simplify the workflow.",
+    "explanation": "The counterfactual subjunctive uses 'were' rather than 'was' after 'if' for hypothetical scenarios."
+  },
+  {
+    "id": 270,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "What does the word 'ubiquitous' mean?",
+    "options": [
+      "Ambiguous and unclear",
+      "Present, appearing, or found everywhere",
+      "Extremely rare and valuable",
+      "Stubbornly resistant to change"
+    ],
+    "answer": "Present, appearing, or found everywhere",
+    "explanation": "'Ubiquitous' describes something that seems to exist everywhere at once."
+  },
+  {
+    "id": 271,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Identify the rhetorical device in: 'Ask not what your country can do for you—ask what you can do for your country.'",
+    "options": [
+      "Oxymoron",
+      "Chiasmus",
+      "Hyperbole",
+      "Euphemism"
+    ],
+    "answer": "Chiasmus",
+    "explanation": "Chiasmus reverses the grammatical or conceptual order of phrases (AB–BA structure) for rhetorical impact."
+  },
+  {
+    "id": 272,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence avoids a dangling modifier?",
+    "options": [
+      "Walking through the park, the trees looked vibrant.",
+      "Having finished the assignment, the laptop was closed.",
+      "Walking through the park, she noticed the vibrant trees.",
+      "Running late, the bus was missed."
+    ],
+    "answer": "Walking through the park, she noticed the vibrant trees.",
+    "explanation": "The subject immediately following the participial phrase ('she') must be the one performing the action ('walking')."
+  },
+  {
+    "id": 273,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "What is the distinction between 'disinterested' and 'uninterested' in precise usage?",
+    "options": [
+      "They are exact synonyms in all contexts",
+      "'Disinterested' means impartial/unbiased; 'uninterested' means bored or lacking curiosity",
+      "'Disinterested' means bored; 'uninterested' means impartial",
+      "'Uninterested' is a verb while 'disinterested' is a noun"
+    ],
+    "answer": "'Disinterested' means impartial/unbiased; 'uninterested' means bored or lacking curiosity",
+    "explanation": "A judge should be disinterested (impartial), not uninterested (indifferent)."
+  },
+  {
+    "id": 274,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which word means 'concise and exact use of words in writing or speech'?",
+    "options": [
+      "Prolixity",
+      "Brevity",
+      "Verbosity",
+      "Circumlocution"
+    ],
+    "answer": "Brevity",
+    "explanation": "'Brevity' refers to concise, exact expression; prolixity, verbosity, and circumlocution mean using too many words."
+  },
+  {
+    "id": 275,
+    "category": "English",
+    "difficulty": "Hard",
+    "question": "Which sentence uses a semicolon correctly?",
+    "options": [
+      "Although it rained; we walked to the library.",
+      "She packed three essentials; a notebook, a pen, and water.",
+      "The build succeeded; however, two edge-case tests still need review.",
+      "He wanted to stay; and finish reading."
+    ],
+    "answer": "The build succeeded; however, two edge-case tests still need review.",
+    "explanation": "A semicolon joins two closely related independent clauses, optionally linked by a conjunctive adverb like 'however'."
+  }
+]

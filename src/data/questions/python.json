@@ -1,0 +1,282 @@
+[
+  {
+    "id": 151,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword defines a function in Python?",
+    "options": ["function", "def", "func", "lambda"],
+    "answer": "def",
+    "explanation": "Python uses the 'def' keyword followed by the function name and parentheses to define functions."
+  },
+  {
+    "id": 152,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which built-in function returns the number of items in a list or string?",
+    "options": ["count()", "size()", "len()", "length()"],
+    "answer": "len()",
+    "explanation": "len(obj) returns the length (number of items) of sequences and collections in Python."
+  },
+  {
+    "id": 153,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "How are code blocks grouped in Python?",
+    "options": ["Curly braces { }", "Indentation", "Parentheses ( )", "begin and end keywords"],
+    "answer": "Indentation",
+    "explanation": "Python uses consistent whitespace indentation to delimit blocks of code."
+  },
+  {
+    "id": 154,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which data type in Python is ordered and immutable?",
+    "options": ["list", "dict", "tuple", "set"],
+    "answer": "tuple",
+    "explanation": "A tuple is an ordered sequence whose elements cannot be modified after creation."
+  },
+  {
+    "id": 155,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "What is the result of 7 // 2 in Python?",
+    "options": ["3.5", "3", "4", "1"],
+    "answer": "3",
+    "explanation": "The // operator performs floor division, returning the integer quotient 3."
+  },
+  {
+    "id": 156,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which symbol begins a single-line comment in Python?",
+    "options": ["//", "/*", "#", "--"],
+    "answer": "#",
+    "explanation": "In Python, anything following '#' on a line is treated as a comment."
+  },
+  {
+    "id": 157,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which method adds a single element to the end of a Python list?",
+    "options": ["add()", "push()", "append()", "insert_end()"],
+    "answer": "append()",
+    "explanation": "list.append(x) adds item x to the end of the list in place."
+  },
+  {
+    "id": 158,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "What does bool(\"\") evaluate to in Python?",
+    "options": ["True", "False", "None", "Error"],
+    "answer": "False",
+    "explanation": "An empty string is falsy in Python, so bool('') returns False."
+  },
+  {
+    "id": 159,
+    "category": "Python",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to handle exceptions raised in a try block?",
+    "options": ["catch", "except", "rescue", "handle"],
+    "answer": "except",
+    "explanation": "Python uses try ... except blocks to catch and handle exceptions."
+  },
+  {
+    "id": 160,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does [x * 2 for x in range(4)] produce?",
+    "options": ["[0, 2, 4, 6]", "[2, 4, 6, 8]", "[0, 2, 4, 6, 8]", "(0, 2, 4, 6)"],
+    "answer": "[0, 2, 4, 6]",
+    "explanation": "range(4) yields 0, 1, 2, 3, so the list comprehension evaluates to [0, 2, 4, 6]."
+  },
+  {
+    "id": 161,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is the purpose of *args in a Python function definition?",
+    "options": [
+      "To unpack keyword arguments into a dictionary",
+      "To accept a variable number of positional arguments as a tuple",
+      "To mark all parameters as required",
+      "To pass pointers by reference"
+    ],
+    "answer": "To accept a variable number of positional arguments as a tuple",
+    "explanation": "*args collects any extra positional arguments passed to the function into a tuple."
+  },
+  {
+    "id": 162,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does dict.get(key, default) return if key is missing?",
+    "options": ["Raises KeyError", "Returns default", "Inserts key automatically", "Returns False always"],
+    "answer": "Returns default",
+    "explanation": "dict.get() safely returns the specified default (or None if omitted) without raising KeyError."
+  },
+  {
+    "id": 163,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What does the 'with' statement (context manager) guarantee when opening a file?",
+    "options": [
+      "The file is loaded into GPU memory",
+      "The file is automatically closed when exiting the block, even if an error occurs",
+      "The file becomes read-only",
+      "The file is backed up to disk"
+    ],
+    "answer": "The file is automatically closed when exiting the block, even if an error occurs",
+    "explanation": "Context managers invoke __enter__ and __exit__, ensuring cleanup even on exceptions."
+  },
+  {
+    "id": 164,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is the difference between '==' and 'is' in Python?",
+    "options": [
+      "'==' compares object identity; 'is' compares values",
+      "'==' compares values; 'is' checks whether two references point to the exact same object",
+      "They are identical for all types",
+      "'is' only works on numbers"
+    ],
+    "answer": "'==' compares values; 'is' checks whether two references point to the exact same object",
+    "explanation": "'==' invokes equality (__eq__), whereas 'is' compares object identity (id(a) == id(b))."
+  },
+  {
+    "id": 165,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "Which slice expression reverses a Python string s?",
+    "options": ["s[-1:0]", "s[::-1]", "s[0:-1]", "s[::0]"],
+    "answer": "s[::-1]",
+    "explanation": "A step of -1 with omitted start and stop slices from the end to the beginning, reversing the sequence."
+  },
+  {
+    "id": 166,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "What is a Python generator function?",
+    "options": [
+      "A function that generates random integers only",
+      "A function using 'yield' to produce values lazily one at a time",
+      "A class constructor with __new__",
+      "A function compiled to C extensions"
+    ],
+    "answer": "A function using 'yield' to produce values lazily one at a time",
+    "explanation": "Generators pause execution at each 'yield' and resume on next(), saving memory on large sequences."
+  },
+  {
+    "id": 167,
+    "category": "Python",
+    "difficulty": "Medium",
+    "question": "Which standard library module provides Counter, defaultdict, and deque?",
+    "options": ["itertools", "functools", "collections", "operator"],
+    "answer": "collections",
+    "explanation": "The 'collections' module supplies specialized container datatypes including Counter, defaultdict, and deque."
+  },
+  {
+    "id": 168,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the classic pitfall of using a mutable default argument like def add_item(x, items=[]):",
+    "options": [
+      "Python raises a SyntaxError at compile time",
+      "The default list is created once at function definition time and shared across calls",
+      "The list is converted to a tuple automatically",
+      "It slows down garbage collection to O(n²)"
+    ],
+    "answer": "The default list is created once at function definition time and shared across calls",
+    "explanation": "Default arguments in Python are evaluated once when 'def' executes, so mutating a default list persists across calls; use None instead."
+  },
+  {
+    "id": 169,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What does the Global Interpreter Lock (GIL) in standard CPython do?",
+    "options": [
+      "Prevents running multiple processes with multiprocessing",
+      "Allows only one thread to execute Python bytecode at a time per interpreter process",
+      "Disables async/await coroutines",
+      "Locks all open files globally"
+    ],
+    "answer": "Allows only one thread to execute Python bytecode at a time per interpreter process",
+    "explanation": "CPython's GIL protects internal object reference counts, so CPU-bound Python threads don't run bytecode in parallel unless using multiprocessing or C extensions."
+  },
+  {
+    "id": 170,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "Which algorithm does Python use to resolve Method Resolution Order (MRO) in multiple inheritance?",
+    "options": ["Depth-first left-to-right", "C3 linearization", "Breadth-first search", "Topological random order"],
+    "answer": "C3 linearization",
+    "explanation": "Python uses C3 superclass linearization to produce a deterministic MRO preserving local precedence and monotonicity."
+  },
+  {
+    "id": 171,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What does defining __slots__ on a Python class primarily achieve?",
+    "options": [
+      "Makes all methods static",
+      "Avoids per-instance __dict__ creation, reducing memory footprint",
+      "Enables multiple inheritance automatically",
+      "Turns the class into an abstract base class"
+    ],
+    "answer": "Avoids per-instance __dict__ creation, reducing memory footprint",
+    "explanation": "__slots__ reserves fixed attribute storage per instance instead of a dynamic __dict__, saving significant memory for many instances."
+  },
+  {
+    "id": 172,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the purpose of functools.wraps inside a decorator?",
+    "options": [
+      "Caches return values using an LRU cache",
+      "Copies the wrapped function's metadata (__name__, __doc__, etc.) onto the wrapper",
+      "Executes the decorator asynchronously",
+      "Validates type annotations at runtime"
+    ],
+    "answer": "Copies the wrapped function's metadata (__name__, __doc__, etc.) onto the wrapper",
+    "explanation": "@functools.wraps preserves the original function's name, docstring, and __wrapped__ reference."
+  },
+  {
+    "id": 173,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "In Python, what makes an object a descriptor?",
+    "options": [
+      "Implementing __iter__ and __next__",
+      "Implementing at least one of __get__, __set__, or __delete__",
+      "Inheriting from dataclasses.dataclass",
+      "Defining __call__ on a metaclass"
+    ],
+    "answer": "Implementing at least one of __get__, __set__, or __delete__",
+    "explanation": "The descriptor protocol (__get__, __set__, __delete__) powers properties, bound methods, classmethod, and staticmethod."
+  },
+  {
+    "id": 174,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "What is the key difference between copy.copy() and copy.deepcopy()?",
+    "options": [
+      "copy() copies nested mutable objects recursively; deepcopy() does not",
+      "copy() creates a shallow copy referencing the same nested objects; deepcopy() recursively copies nested objects",
+      "deepcopy() only works on dictionaries",
+      "copy() mutates the original list"
+    ],
+    "answer": "copy() creates a shallow copy referencing the same nested objects; deepcopy() recursively copies nested objects",
+    "explanation": "Shallow copy duplicates only the outer container, whereas deepcopy recursively clones all nested objects."
+  },
+  {
+    "id": 175,
+    "category": "Python",
+    "difficulty": "Hard",
+    "question": "Which protocol allows custom classes to work with 'async with' statements?",
+    "options": [
+      "__enter__ and __exit__",
+      "__aenter__ and __aexit__",
+      "__await__ and __iter__",
+      "__async__ and __close__"
+    ],
+    "answer": "__aenter__ and __aexit__",
+    "explanation": "Asynchronous context managers implement awaitable __aenter__ and __aexit__ methods for use with 'async with'."
+  }
+]

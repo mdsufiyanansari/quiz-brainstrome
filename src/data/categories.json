@@ -1,0 +1,74 @@
+[
+  {
+    "id": "all",
+    "name": "All Topics",
+    "description": "Explore every subject across the bank",
+    "icon": "🌐"
+  },
+  {
+    "id": "General Knowledge",
+    "name": "General Knowledge",
+    "description": "World facts, culture and milestones",
+    "icon": "🌍"
+  },
+  {
+    "id": "Science",
+    "name": "Science",
+    "description": "Physics, chemistry and biology",
+    "icon": "🔬"
+  },
+  {
+    "id": "Technology",
+    "name": "Technology",
+    "description": "Web, networking and modern tech",
+    "icon": "💻"
+  },
+  {
+    "id": "Reasoning",
+    "name": "Logical Reasoning",
+    "description": "Patterns, puzzles and deduction",
+    "icon": "🧩"
+  },
+  {
+    "id": "Computer Science",
+    "name": "Computer Science",
+    "description": "Algorithms, OS and architecture",
+    "icon": "🖥️"
+  },
+  {
+    "id": "JavaScript",
+    "name": "JavaScript",
+    "description": "ES6+, DOM, async and runtime",
+    "icon": "⚡"
+  },
+  {
+    "id": "Python",
+    "name": "Python",
+    "description": "Syntax, data structures and stdlib",
+    "icon": "🐍"
+  },
+  {
+    "id": "Mathematics",
+    "name": "Mathematics",
+    "description": "Arithmetic, algebra and geometry",
+    "icon": "📐"
+  },
+  {
+    "id": "History",
+    "name": "History",
+    "description": "Civilizations, empires and eras",
+    "icon": "🏛️"
+  },
+  {
+    "id": "Geography",
+    "name": "Geography",
+    "description": "Continents, rivers and capitals",
+    "icon": "🗺️"
+  },
+  {
+    "id": "English",
+    "name": "English",
+    "description": "Grammar, vocabulary and usage",
+    "icon": "📚"
+  }
+]

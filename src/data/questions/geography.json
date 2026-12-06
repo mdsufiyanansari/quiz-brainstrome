@@ -1,0 +1,237 @@
+[
+  {
+    "id": 226,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "How many continents are commonly recognized on Earth?",
+    "options": ["5", "6", "7", "8"],
+    "answer": "7",
+    "explanation": "The seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia."
+  },
+  {
+    "id": 227,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the largest continent by both area and population?",
+    "options": ["Africa", "Asia", "Europe", "North America"],
+    "answer": "Asia",
+    "explanation": "Asia covers roughly 30% of Earth's land area and is home to more than half of the global population."
+  },
+  {
+    "id": 228,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "What is the capital city of France?",
+    "options": ["Lyon", "Marseille", "Paris", "Nice"],
+    "answer": "Paris",
+    "explanation": "Paris is the capital and largest city of France, located on the Seine River."
+  },
+  {
+    "id": 229,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the highest mountain above sea level on Earth?",
+    "options": ["K2", "Mount Kilimanjaro", "Mount Everest", "Kangchenjunga"],
+    "answer": "Mount Everest",
+    "explanation": "Mount Everest in the Himalayas reaches 8,848.86 meters above sea level."
+  },
+  {
+    "id": 230,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which imaginary line divides Earth into the Northern and Southern Hemispheres?",
+    "options": ["Prime Meridian", "Tropic of Cancer", "Equator", "International Date Line"],
+    "answer": "Equator",
+    "explanation": "The Equator lies at 0° latitude, separating the Northern and Southern Hemispheres."
+  },
+  {
+    "id": 231,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which country is both a country and a continent?",
+    "options": ["New Zealand", "Australia", "Greenland", "Madagascar"],
+    "answer": "Australia",
+    "explanation": "Australia is the smallest continent and the sixth-largest country by total area."
+  },
+  {
+    "id": 232,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "Which is the largest hot desert in the world?",
+    "options": ["Gobi Desert", "Kalahari Desert", "Sahara Desert", "Arabian Desert"],
+    "answer": "Sahara Desert",
+    "explanation": "The Sahara spans over 9 million square kilometers across North Africa."
+  },
+  {
+    "id": 233,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "In which country is the Amazon Rainforest primarily located?",
+    "options": ["Colombia", "Peru", "Brazil", "Venezuela"],
+    "answer": "Brazil",
+    "explanation": "About 60% of the Amazon Rainforest lies within Brazil."
+  },
+  {
+    "id": 234,
+    "category": "Geography",
+    "difficulty": "Easy",
+    "question": "What is the capital city of Canada?",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+    "answer": "Ottawa",
+    "explanation": "Ottawa, in Ontario, is the federal capital of Canada."
+  },
+  {
+    "id": 235,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which river carries the largest volume of water by discharge in the world?",
+    "options": ["Nile River", "Amazon River", "Yangtze River", "Mississippi River"],
+    "answer": "Amazon River",
+    "explanation": "The Amazon River accounts for roughly one-fifth of all river water flowing into the oceans."
+  },
+  {
+    "id": 236,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which strait separates Europe (Spain) from Africa (Morocco)?",
+    "options": ["Strait of Hormuz", "Strait of Malacca", "Strait of Gibraltar", "Bering Strait"],
+    "answer": "Strait of Gibraltar",
+    "explanation": "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea."
+  },
+  {
+    "id": 237,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which country has the longest coastline in the world?",
+    "options": ["Russia", "Indonesia", "Canada", "Australia"],
+    "answer": "Canada",
+    "explanation": "Canada's coastline stretches over 202,000 kilometers, including its vast Arctic archipelago."
+  },
+  {
+    "id": 238,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "What is the capital city of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+    "answer": "Canberra",
+    "explanation": "Canberra was chosen in 1908 as a compromise capital between Sydney and Melbourne."
+  },
+  {
+    "id": 239,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which mountain range separates Europe from Asia?",
+    "options": ["Alps", "Caucasus", "Ural Mountains", "Carpathians"],
+    "answer": "Ural Mountains",
+    "explanation": "The Ural Mountains run north-to-south through western Russia, forming a traditional boundary between Europe and Asia."
+  },
+  {
+    "id": 240,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which African country is completely surrounded by South Africa?",
+    "options": ["Eswatini", "Lesotho", "Botswana", "Namibia"],
+    "answer": "Lesotho",
+    "explanation": "Lesotho is an enclave country entirely encircled by South Africa."
+  },
+  {
+    "id": 241,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "Which body of water has such high salinity that humans float effortlessly in it?",
+    "options": ["Caspian Sea", "Dead Sea", "Red Sea", "Black Sea"],
+    "answer": "Dead Sea",
+    "explanation": "The Dead Sea is a hypersaline landlocked lake bordering Jordan, Israel, and the West Bank."
+  },
+  {
+    "id": 242,
+    "category": "Geography",
+    "difficulty": "Medium",
+    "question": "What is the smallest independent country in the world by land area?",
+    "options": ["Monaco", "San Marino", "Vatican City", "Liechtenstein"],
+    "answer": "Vatican City",
+    "explanation": "Vatican City covers roughly 0.49 square kilometers within Rome, Italy."
+  },
+  {
+    "id": 243,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "What is the deepest known point in Earth's oceans?",
+    "options": ["Puerto Rico Trench", "Java Trench", "Challenger Deep (Mariana Trench)", "Tonga Trench"],
+    "answer": "Challenger Deep (Mariana Trench)",
+    "explanation": "Challenger Deep in the western Pacific's Mariana Trench reaches nearly 11,000 meters deep."
+  },
+  {
+    "id": 244,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which is the only sea on Earth with no coastlines, bounded entirely by ocean currents?",
+    "options": ["Aral Sea", "Sargasso Sea", "Coral Sea", "Barents Sea"],
+    "answer": "Sargasso Sea",
+    "explanation": "Located in the North Atlantic Gyre, the Sargasso Sea is defined purely by four surrounding ocean currents."
+  },
+  {
+    "id": 245,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which country spans the most time zones when including its overseas territories?",
+    "options": ["Russia", "United States", "France", "United Kingdom"],
+    "answer": "France",
+    "explanation": "Due to overseas departments and territories across every ocean, France spans 12 time zones."
+  },
+  {
+    "id": 246,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which two countries are doubly landlocked (surrounded only by other landlocked countries)?",
+    "options": [
+      "Bolivia and Paraguay",
+      "Liechtenstein and Uzbekistan",
+      "Andorra and Bhutan",
+      "Nepal and Mongolia"
+    ],
+    "answer": "Liechtenstein and Uzbekistan",
+    "explanation": "Travelers from Liechtenstein or Uzbekistan must cross at least two international borders to reach an open ocean."
+  },
+  {
+    "id": 247,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Lake Baikal, the world's deepest freshwater lake, is located in which region?",
+    "options": ["Kazakhstan", "Siberia, Russia", "Mongolia", "Northern Canada"],
+    "answer": "Siberia, Russia",
+    "explanation": "Lake Baikal in southern Siberia reaches 1,642 meters deep and holds about 20% of Earth's unfrozen surface fresh water."
+  },
+  {
+    "id": 248,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which city is the only major metropolis transcontinental across both Europe and Asia across the Bosphorus?",
+    "options": ["Baku", "Tbilisi", "Istanbul", "Athens"],
+    "answer": "Istanbul",
+    "explanation": "Istanbul straddles the Bosphorus Strait, with historic districts on both the European and Asian sides."
+  },
+  {
+    "id": 249,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "At approximately 0° latitude and 0° longitude, where do the Equator and Prime Meridian intersect?",
+    "options": [
+      "Indian Ocean south of Sri Lanka",
+      "Gulf of Guinea in the Atlantic Ocean",
+      "Mediterranean Sea near Malta",
+      "Pacific Ocean near Ecuador"
+    ],
+    "answer": "Gulf of Guinea in the Atlantic Ocean",
+    "explanation": "The point (0°N, 0°E), nicknamed 'Null Island', lies in international waters of the Gulf of Guinea off West Africa."
+  },
+  {
+    "id": 250,
+    "category": "Geography",
+    "difficulty": "Hard",
+    "question": "Which South American capital city is the highest administrative capital in the world (around 3,640 m above sea level)?",
+    "options": ["Quito", "Bogotá", "La Paz", "Sucre"],
+    "answer": "La Paz",
+    "explanation": "La Paz, Bolivia's seat of government, sits at ~3,640 meters (11,942 ft), higher than Quito (~2,850 m)."
+  }
+]

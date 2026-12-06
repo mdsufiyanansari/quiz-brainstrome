@@ -1,0 +1,15 @@
+{
+  "appName": "Brainstorm",
+  "questionsPerQuiz": 10,
+  "questionCountOptions": [5, 10, 15, 20, 25, "All"],
+  "timerOptions": [15, 30, 45, 60],
+  "defaultTimerSeconds": 30,
+  "timerEnabled": true,
+  "showExplanation": true,
+  "difficulties": [
+    "All Levels",
+    "Easy",
+    "Medium",
+    "Hard"
+  ]
+}
